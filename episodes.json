@@ -586,5 +586,98 @@
     "url": "https://www.newyorkfed.org/markets/reference-rates/effr"
    }
   ]
+ },
+ {
+  "id": "deep-dive--anti-vegf-therapy-2026-11-29",
+  "title": "Deep Dive \u00b7 Anti-VEGF Therapy: From Bevacizumab to Faricimab and High-Dose Aflibercept",
+  "format": "Deep Dive",
+  "topic": "Anti-VEGF Therapy: From Bevacizumab to Faricimab and High-Dose Aflibercept",
+  "date": "2026-11-29",
+  "file": "deep-dive--anti-vegf-therapy-2026-11-29.mp3",
+  "bytes": 29293777,
+  "mime": "audio/mpeg",
+  "seconds": 2441,
+  "summary": "Anti-VEGF therapy has transformed neovascular age-related macular degeneration (nAMD) and diabetic macular edema (DME) treatment, shifting the focus from just blocking VEGF to which molecule, how often, and at what cost and risk. Recent innovations primarily aim for increased durability to reduce injection burden while maintaining vision.",
+  "key_points": [
+   "Vascular endothelial growth factor A (VEGF-A) drives neovascularization and leakage, while angiopoietin-2 (Ang-2) destabilizes vessels and sensitizes them to VEGF.",
+   "Anti-VEGF agents differ in molecular size, Fc region presence, and specific targets (VEGF-A, VEGF-B, PlGF, Ang-2), which predict durability and systemic exposure.",
+   "The CATT and IVAN trials demonstrated ranibizumab and bevacizumab equivalence on visual acuity outcomes in nAMD when administered on matched schedules.",
+   "In Protocol T for DME, aflibercept showed an advantage in eyes with 20/50 or worse baseline vision at one year, with ranibizumab's efficacy catching up by two years.",
+   "Treat-and-extend (T&E) regimens balance efficacy and patient burden by proactively adjusting injection intervals based on disease activity, using the patient's last dry interval as a benchmark.",
+   "Faricimab (a bispecific anti-VEGF-A/Ang-2 antibody) and aflibercept 8 mg (a higher dose of aflibercept) both matched aflibercept 2 mg's vision, with many patients achieving every 12 to 16-week dosing intervals.",
+   "Brolucizumab, a small anti-VEGF-A fragment, provided extended intervals but carried an immune-mediated risk of retinal vasculitis and occlusion, which was amplified by frequent dosing in the MERLIN trial.",
+   "Emerging durability strategies include biosimilars (to lower cost), the Port Delivery System (a refillable implant with surgical risks), and gene therapy (unproven in phase 3, aiming for one-time treatment)."
+  ],
+  "pearls": [
+   "Every durability claim in retina is a claim about target breadth, molar dose, or clearance.",
+   "In DME, let baseline acuity pick the drug; for 20/50 or worse, start strong.",
+   "Treat-and-extend finds the patient's longest dry interval, and that interval, not the drug label, is your benchmark when considering drug switches.",
+   "With brolucizumab, intraocular inflammation is a stop sign; its maintenance interval must never be shortened below every eight weeks.",
+   "Every durability strategy moves risk somewhere: whether into the molecule, the device, or the gene therapy vector."
+  ],
+  "quiz": [
+   {
+    "q": "In Protocol T at one year, for eyes twenty fifty or worse, what were the letter gains for aflibercept, bevacizumab, and ranibizumab?",
+    "a": "Eighteen point nine, eleven point eight, and fourteen point two."
+   },
+   {
+    "q": "In TENAYA and LUCERNE, roughly what share of faricimab patients were on every-sixteen-week dosing at week forty-eight?",
+    "a": "About forty-five percent, with roughly eighty percent at every twelve weeks or longer."
+   },
+   {
+    "q": "In MERLIN, what were the intraocular inflammation rates for brolucizumab and aflibercept every four weeks, and what interval rule followed?",
+    "a": "Nine point three percent versus four point five, and maintenance must not be shorter than every eight weeks."
+   }
+  ],
+  "sources": [
+   {
+    "title": "CATT Research Group, Ranibizumab and Bevacizumab for Neovascular AMD (NEJM 2011, PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3157322/"
+   },
+   {
+    "title": "DRCR Network, Aflibercept, Bevacizumab, or Ranibizumab for DME (NEJM 2015, PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4422053/"
+   },
+   {
+    "title": "Wells et al., Protocol T Two-Year Results (Ophthalmology 2016, PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877252/"
+   },
+   {
+    "title": "Anti-VEGF Therapies in Ophthalmology, comprehensive review (2025, PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12528764/"
+   },
+   {
+    "title": "Exploring New Horizons in nAMD (Eye 2024, PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11733175/"
+   },
+   {
+    "title": "Ranibizumab Port Delivery System review (2024, PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10974226/"
+   },
+   {
+    "title": "TENAYA and LUCERNE design paper (Ophthalmology Science 2021, PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9559073/"
+   },
+   {
+    "title": "Vabysmo (faricimab) FDA label 2022",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/761235s000lbl.pdf"
+   },
+   {
+    "title": "Eylea HD (aflibercept 8 mg) FDA label 2023",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/761355s000lbl.pdf"
+   },
+   {
+    "title": "Beovu (brolucizumab) FDA label 2023",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/761125s020lbl.pdf"
+   },
+   {
+    "title": "Heier et al., TENAYA and LUCERNE (Lancet 2022, Europe PMC)",
+    "url": "https://europepmc.org/article/MED/35085502"
+   },
+   {
+    "title": "Wykoff et al., YOSEMITE and RHINE (Lancet 2022, Europe PMC)",
+    "url": "https://europepmc.org/article/MED/35085503"
+   }
+  ]
  }
 ]
