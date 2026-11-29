@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Intro"
+  },
+  {
+   "startTime": 131.797,
+   "title": "Chapter 1: VEGF biology and the molecules that block it"
+  },
+  {
+   "startTime": 1199.717,
+   "title": "Chapter 2: Bevacizumab and ranibizumab: the off-label revolution and CATT/IVAN"
+  },
+  {
+   "startTime": 1905.427,
+   "title": "Chapter 3: Aflibercept and Protocol T: when baseline vision changes the answer"
+  },
+  {
+   "startTime": 2519.537,
+   "title": "Chapter 4: Dosing regimens: monthly, PRN, and treat-and-extend"
+  },
+  {
+   "startTime": 3048.597,
+   "title": "Chapter 5: Faricimab and the angiopoietin-2 axis: TENAYA/LUCERNE and YOSEMITE/RHINE"
+  },
+  {
+   "startTime": 3638.277,
+   "title": "Chapter 6: Aflibercept 8 mg: PULSAR and PHOTON"
+  },
+  {
+   "startTime": 4228.317,
+   "title": "Chapter 7: Brolucizumab and the inflammation lesson"
+  },
+  {
+   "startTime": 4712.557,
+   "title": "Chapter 8: Biosimilars, the Port Delivery System, and gene therapy"
+  }
+ ]
+}

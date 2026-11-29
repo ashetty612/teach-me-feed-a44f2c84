@@ -679,5 +679,98 @@
     "url": "https://europepmc.org/article/MED/35085503"
    }
   ]
+ },
+ {
+  "id": "deep-dive--anti-vegf-therapy-nlm-2026-11-29",
+  "title": "Deep Dive \u00b7 Anti-VEGF Therapy (NotebookLM Audio Overview)",
+  "format": "Deep Dive",
+  "topic": "Anti-VEGF Therapy (NotebookLM Audio Overview)",
+  "date": "2026-11-29",
+  "file": "deep-dive--anti-vegf-therapy-nlm-2026-11-29.mp3",
+  "bytes": 39877738,
+  "mime": "audio/mpeg",
+  "seconds": 3323,
+  "summary": "This podcast and book comprehensively detail the evolution of anti-VEGF therapy in ophthalmology, from early off-label use to modern engineered molecules and future delivery systems. It focuses on the mechanisms, landmark trials, dosing strategies, and safety profiles to empower ophthalmologists in their clinical decision-making.",
+  "key_points": [
+   "Anti-VEGF therapy achieved unprecedented vision gains in nAMD by neutralizing a single signaling protein (VEGF-A) for the first time in medical history.",
+   "Drug differences in target breadth, molar dose, and clearance fundamentally explain their clinical behavior and durability.",
+   "The CATT and IVAN trials proved visual equivalence between Bevacizumab and Ranibizumab when used on matched treatment schedules for nAMD, highlighting that regimen often beats molecule.",
+   "Protocol T demonstrated that Aflibercept's one-year visual advantage in DME is concentrated in patients with worse baseline vision (20/50 or worse), while for mild loss, all agents perform similarly.",
+   "Treat-and-extend (T&E) regimens are clinically superior to PRN by proactively finding a patient's individual biological durability threshold, reducing undertreatment risks.",
+   "Faricimab (VEGF-A and Ang-2) and Aflibercept 8 mg (higher molar dose) both achieve extended 12- to 16-week dosing intervals while maintaining visual non-inferiority to standard agents.",
+   "Brolucizumab, a tiny single-chain fragment, achieved high durability but carried a significant risk of severe retinal arterial occlusive vasculitis due to its immunogenicity.",
+   "Future frontiers include biosimilars for cost reduction, implantable Port Delivery Systems for sustained release, and gene therapy for permanent endogenous anti-VEGF production, though these introduce new surgical and immunological challenges."
+  ],
+  "pearls": [
+   "Whenever evaluating a new anti-VEGF drug, consider its target breadth, molar dose, and clearance, as these three levers explain almost every clinical difference in durability and efficacy.",
+   "For diabetic macular edema patients, let the baseline visual acuity pick the drug: if there is mild vision loss, any agent will suffice, but for 20/50 or worse, start with the strongest available agent to secure rapid first-year gains.",
+   "In treating nAMD, implement a treat-and-extend regimen to proactively discover each individual patient's longest dry interval, which becomes your true benchmark for clinical success, optimizing vision while minimizing burden.",
+   "Be vigilant with Brolucizumab; any sign of intraocular inflammation should be considered a stop sign due to its association with severe, sight-threatening retinal arterial occlusive vasculitis, and never shorten its maintenance interval below eight weeks.",
+   "The ultimate durability lever in retina is continuous endogenous production via gene therapy or mechanical sustained release via implants, but their novel surgical hardware and permanent immunological risks currently limit widespread immediate adoption."
+  ],
+  "quiz": [
+   {
+    "q": "Which pivotal trials definitively proved that Bevacizumab and Ranibizumab have equivalent visual outcomes on matched schedules?",
+    "a": "The CATT and IVAN trials."
+   },
+   {
+    "q": "According to the DRCR.net's Protocol T, at what specific baseline visual acuity does Aflibercept show a clear one-year advantage over Bevacizumab?",
+    "a": "At 20/50 or worse."
+   },
+   {
+    "q": "What specific severe inflammatory adverse event is associated with Brolucizumab that serves as a permanent clinical warning for heavily engineered single-chain molecules?",
+    "a": "Retinal arterial occlusive vasculitis."
+   }
+  ],
+  "sources": [
+   {
+    "title": "CATT Research Group, Ranibizumab and Bevacizumab for Neovascular AMD (NEJM 2011, PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3157322/"
+   },
+   {
+    "title": "DRCR Network, Aflibercept, Bevacizumab, or Ranibizumab for DME (NEJM 2015, PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4422053/"
+   },
+   {
+    "title": "Wells et al., Protocol T Two-Year Results (Ophthalmology 2016, PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877252/"
+   },
+   {
+    "title": "Anti-VEGF Therapies in Ophthalmology, comprehensive review (2025, PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12528764/"
+   },
+   {
+    "title": "Exploring New Horizons in nAMD (Eye 2024, PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11733175/"
+   },
+   {
+    "title": "Ranibizumab Port Delivery System review (2024, PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10974226/"
+   },
+   {
+    "title": "TENAYA and LUCERNE design paper (Ophthalmology Science 2021, PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9559073/"
+   },
+   {
+    "title": "Vabysmo (faricimab) FDA label 2022",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/761235s000lbl.pdf"
+   },
+   {
+    "title": "Eylea HD (aflibercept 8 mg) FDA label 2023",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/761355s000lbl.pdf"
+   },
+   {
+    "title": "Beovu (brolucizumab) FDA label 2023",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/761125s020lbl.pdf"
+   },
+   {
+    "title": "Heier et al., TENAYA and LUCERNE (Lancet 2022, Europe PMC)",
+    "url": "https://europepmc.org/article/MED/35085502"
+   },
+   {
+    "title": "Wykoff et al., YOSEMITE and RHINE (Lancet 2022, Europe PMC)",
+    "url": "https://europepmc.org/article/MED/35085503"
+   }
+  ]
  }
 ]
