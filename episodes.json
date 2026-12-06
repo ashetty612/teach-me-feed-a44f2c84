@@ -772,5 +772,96 @@
     "url": "https://europepmc.org/article/MED/35085503"
    }
   ]
+ },
+ {
+  "id": "deep-dive--index-funds-vs-concentrated-bets-2026-12-06",
+  "title": "Deep Dive \u00b7 Index Funds vs Concentrated Bets: What the Evidence Says",
+  "format": "Deep Dive",
+  "topic": "Index Funds vs Concentrated Bets: What the Evidence Says",
+  "date": "2026-12-06",
+  "file": "deep-dive--index-funds-vs-concentrated-bets-2026-12-06.mp3",
+  "bytes": 38840155,
+  "mime": "audio/mpeg",
+  "seconds": 3237,
+  "summary": "This episode and book companion explore the foundational debate between low-cost index investing and concentrated active bets, analyzing the hard mathematical and historical evidence behind market performance. Drawing from classic financial literature like William Sharpe's arithmetic of active management and data scoreboards such as SPIVA and Morningstar, the text breaks down why the average active investor trails the market after costs.",
+  "key_points": [
+   "William Sharpe's 1991 paper proves through simple addition and subtraction that active management is a zero-sum game before costs and a negative-sum game after fees.",
+   "The SPIVA 2024 scorecard revealed that roughly 89.5% of large-cap active funds underperformed the S&P 500 over a 15-year horizon.",
+   "Morningstar data shows that long-term active success rates are highest in less liquid asset classes like bonds and real estate rather than efficient large-cap equities.",
+   "Eugene Fama and Kenneth French's 2010 study found that true skill exists before fees but is exceedingly rare and largely absorbed by management costs.",
+   "Hendrik Bessembinder's 2018 research on stock skew demonstrated that just 4% of stocks accounted for all net wealth creation in the US market from 1926 to 2016.",
+   "Warren Buffett famously won a 10-year bet proving that a low-cost S&P 500 index fund easily outperforms a basket of heavily-fee'd funds of hedge funds.",
+   "FINRA warns that concentration risk can stem not just from intentional single-stock bets, but also from heavily correlated assets, company stock, and hidden overlaps across funds."
+  ],
+  "pearls": [
+   "The index is simply the average of everyone; beating it means beating other investors after paying higher fees and transaction costs than they do.",
+   "Read the 15-year scorecard rows instead of the 1-year rows, because time is what exposes the compounding damage of fees.",
+   "In a highly skewed market where a few outliers drive all net returns, the typical concentrated portfolio faces a higher probability of missing the winners.",
+   "Use a core-and-satellite portfolio structure to establish your baseline odds with low-cost indexing while keeping speculative, high-conviction bets safely constrained."
+  ],
+  "quiz": [
+   {
+    "q": "According to William Sharpe's arithmetic of active management, what happens to the aggregate returns of active managers after accounting for costs?",
+    "a": "The average active dollar must underperform the average passive dollar after costs because active management structurally incurs higher fees and trading friction."
+   },
+   {
+    "q": "What did Hendrik Bessembinder's 2018 paper reveal about long-term individual stock returns?",
+    "a": "More than half of all common stocks had negative lifetime returns, and the entire net wealth creation of the US stock market came from just the top 4% of performing companies."
+   },
+   {
+    "q": "What did Eugene Fama and Kenneth French conclude regarding investment skill and fund performance?",
+    "a": "While true skill exists in a very small fraction of managers before fees, it is so modest that after paying high management fees, almost nothing is left for the investor."
+   }
+  ],
+  "sources": [
+   {
+    "title": "William F. Sharpe, The Arithmetic of Active Management (Financial Analysts Journal, 1991)",
+    "url": "https://web.stanford.edu/~wfsharpe/art/active/active.htm"
+   },
+   {
+    "title": "Vanguard, The case for low-cost index-fund investing (Lawrence and Plagge, May 2023)",
+    "url": "https://www.vanguard.co.uk/content/dam/intl/europe/documents/en/whitepapers/the-case-for-low-cost-index-fund-investing-uk.pdf"
+   },
+   {
+    "title": "S&P Dow Jones Indices, SPIVA U.S. Scorecard Year-End 2024",
+    "url": "https://www.spglobal.com/spdji/en/documents/spiva/spiva-us-year-end-2024.pdf"
+   },
+   {
+    "title": "Ritholtz Wealth Management, The Data on Active Large Cap Underperformance (May 2025, SPIVA figures)",
+    "url": "https://ritholtz.com/2025/05/the-data-on-active-large-cap-underperformance/"
+   },
+   {
+    "title": "ICFS, SPIVA Scorecard Results: Reading the Historical Evidence (2026)",
+    "url": "https://icfs.com/specialists-desk/spiva-scorecard-results"
+   },
+   {
+    "title": "Morningstar, Better Conditions Did Not Yield Better Results for Active Managers in 2025",
+    "url": "https://www.morningstar.com/funds/better-conditions-did-not-yield-better-results-active-managers-2025"
+   },
+   {
+    "title": "InvestmentNews, Active managers face shrinking odds of beating indexes (2026)",
+    "url": "https://www.investmentnews.com/practice-management/active-managers-face-shrinking-odds-of-beating-indexes-morningstar-finds/265335"
+   },
+   {
+    "title": "Morningstar US Active/Passive Barometer, Midyear 2025",
+    "url": "https://www.morningstar.com/content/cs-assets/v3/assets/blt9415ea4cc4157833/blt81bb25c707523e4f/6890cff4b1ec87fd0be6c50c/H2_2025_US_Active_Passive_Barometer.pdf"
+   },
+   {
+    "title": "Citywire, Just 33% of active funds outperformed in H1 2025",
+    "url": "https://citywire.com/pro-buyer/news/just-33-of-active-funds-outperformed-in-h1-2025-morningstar/a2471721"
+   },
+   {
+    "title": "Fama and French, Luck versus Skill in the Cross-Section of Mutual Fund Returns (Journal of Finance 2010, open copy)",
+    "url": "https://blog.nalo.fr/wp-content/uploads/2016/04/Luck-versus-Skilll-in-the-Cross-Section-of-Mutual-Fund-Returns.pdf"
+   },
+   {
+    "title": "Fama and French 2010, version of record",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.2010.01598.x"
+   },
+   {
+    "title": "Hendrik Bessembinder, Do Stocks Outperform Treasury Bills? (JFE 2018, accepted manuscript)",
+    "url": "https://plps.com/wp-content/uploads/2018/10/Bessembinder-DoStocksOutperfomTreasuryBills.pdf"
+   }
+  ]
  }
 ]
