@@ -774,6 +774,97 @@
   ]
  },
  {
+  "id": "debate--index-funds-vs-concentrated-bets-2026-12-06",
+  "title": "Debate \u00b7 Index Funds vs Concentrated Bets: What the Evidence Says",
+  "format": "Debate",
+  "topic": "Index Funds vs Concentrated Bets: What the Evidence Says",
+  "date": "2026-12-06",
+  "file": "debate--index-funds-vs-concentrated-bets-2026-12-06.mp3",
+  "bytes": 14652343,
+  "mime": "audio/mpeg",
+  "seconds": 1221,
+  "summary": "This episode explores the evidence behind index funds and concentrated bets, comparing William Sharpe's arithmetic, SPIVA scoreboards, and Fama and French's findings on skill against Bessembinder's stock market skew and Berkshire Hathaway's record. Rhea and Dev debate whether broad indexing or high-conviction concentration offers the best path for an investor.",
+  "key_points": [
+   "William Sharpe's arithmetic shows that after accounting for costs, the average active dollar must trail the average passive dollar.",
+   "SPIVA scoreboards reveal that nearly ninety percent of active large-cap US funds trailed the S&P 500 over a fifteen-year horizon.",
+   "Fama and French's simulations demonstrate that while real skill exists before fees, it is modest, rare, and largely erased by costs.",
+   "Hendrik Bessembinder's research shows that a small percentage of firms account for all net wealth creation in the US stock market, exhibiting strong positive skew.",
+   "Warren Buffett's ten-year bet against funds-of-funds highlighted the destructive compounding effect of layered fees.",
+   "Berkshire Hathaway's exceptional sixty-year compounding record provides a rare counterexample of successful long-term concentration.",
+   "FINRA warns that holding correlated assets still exposes an investor to concentration risk, regardless of how many individual funds they own."
+  ],
+  "pearls": [
+   "The index is the average of everyone; beating it means beating other investors after paying more than they do.",
+   "Read the fifteen-year row, not the one-year row, because time is what exposes costs.",
+   "In a skewed market, the typical concentrated portfolio does worse than the average portfolio, while a rare one does far better.",
+   "Decide the satellite size before you pick the satellite stocks, ensuring a core-and-satellite approach protects your primary odds."
+  ],
+  "quiz": [
+   {
+    "q": "In SPIVA's data as of December 2024, what share of active large-cap funds trailed the S&P 500 over fifteen years?",
+    "a": "Eighty-nine point five percent."
+   },
+   {
+    "q": "In Bessembinder's study, what share of firms created all of the net wealth in the US stock market since 1926?",
+    "a": "About four percent, representing 1,092 firms."
+   },
+   {
+    "q": "In Buffett's ten-year bet, what was the final gain for the index fund versus the funds-of-funds?",
+    "a": "One hundred twenty-five point eight percent for the index fund versus about thirty-six percent for the funds-of-funds."
+   }
+  ],
+  "sources": [
+   {
+    "title": "William F. Sharpe, The Arithmetic of Active Management (Financial Analysts Journal, 1991)",
+    "url": "https://web.stanford.edu/~wfsharpe/art/active/active.htm"
+   },
+   {
+    "title": "Vanguard, The case for low-cost index-fund investing (Lawrence and Plagge, May 2023)",
+    "url": "https://www.vanguard.co.uk/content/dam/intl/europe/documents/en/whitepapers/the-case-for-low-cost-index-fund-investing-uk.pdf"
+   },
+   {
+    "title": "S&P Dow Jones Indices, SPIVA U.S. Scorecard Year-End 2024",
+    "url": "https://www.spglobal.com/spdji/en/documents/spiva/spiva-us-year-end-2024.pdf"
+   },
+   {
+    "title": "Ritholtz Wealth Management, The Data on Active Large Cap Underperformance (May 2025, SPIVA figures)",
+    "url": "https://ritholtz.com/2025/05/the-data-on-active-large-cap-underperformance/"
+   },
+   {
+    "title": "ICFS, SPIVA Scorecard Results: Reading the Historical Evidence (2026)",
+    "url": "https://icfs.com/specialists-desk/spiva-scorecard-results"
+   },
+   {
+    "title": "Morningstar, Better Conditions Did Not Yield Better Results for Active Managers in 2025",
+    "url": "https://www.morningstar.com/funds/better-conditions-did-not-yield-better-results-active-managers-2025"
+   },
+   {
+    "title": "InvestmentNews, Active managers face shrinking odds of beating indexes (2026)",
+    "url": "https://www.investmentnews.com/practice-management/active-managers-face-shrinking-odds-of-beating-indexes-morningstar-finds/265335"
+   },
+   {
+    "title": "Morningstar US Active/Passive Barometer, Midyear 2025",
+    "url": "https://www.morningstar.com/content/cs-assets/v3/assets/blt9415ea4cc4157833/blt81bb25c707523e4f/6890cff4b1ec87fd0be6c50c/H2_2025_US_Active_Passive_Barometer.pdf"
+   },
+   {
+    "title": "Citywire, Just 33% of active funds outperformed in H1 2025",
+    "url": "https://citywire.com/pro-buyer/news/just-33-of-active-funds-outperformed-in-h1-2025-morningstar/a2471721"
+   },
+   {
+    "title": "Fama and French, Luck versus Skill in the Cross-Section of Mutual Fund Returns (Journal of Finance 2010, open copy)",
+    "url": "https://blog.nalo.fr/wp-content/uploads/2016/04/Luck-versus-Skilll-in-the-Cross-Section-of-Mutual-Fund-Returns.pdf"
+   },
+   {
+    "title": "Fama and French 2010, version of record",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.2010.01598.x"
+   },
+   {
+    "title": "Hendrik Bessembinder, Do Stocks Outperform Treasury Bills? (JFE 2018, accepted manuscript)",
+    "url": "https://plps.com/wp-content/uploads/2018/10/Bessembinder-DoStocksOutperfomTreasuryBills.pdf"
+   }
+  ]
+ },
+ {
   "id": "deep-dive--index-funds-vs-concentrated-bets-2026-12-06",
   "title": "Deep Dive \u00b7 Index Funds vs Concentrated Bets: What the Evidence Says",
   "format": "Deep Dive",

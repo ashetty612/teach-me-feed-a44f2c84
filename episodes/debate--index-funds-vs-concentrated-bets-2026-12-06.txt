@@ -1,0 +1,125 @@
+# Cold open
+Rhea: In two thousand eight, Warren Buffett put real money behind a simple claim. A cheap S and P five hundred index fund would beat a hand-picked group of hedge funds over ten years.
+Dev: And in the first year, he was losing. Every one of the five funds-of-funds beat his index fund in two thousand eight.
+Rhea: Then the roof fell in, as he put it. The index fund won every one of the next nine years. Final score: one hundred twenty-five point eight percent for the index, about thirty-six percent for the funds-of-funds.
+Dev: And the man who won that bet built his fortune owning a short list of very large positions. So which Buffett do you believe?
+Rhea: That's today's Debate. I'm Rhea, and I'll argue for broad, low-cost index funds.
+Dev: I'm Dev, and I'll argue for concentrated bets: a few high-conviction positions, sized to matter. Educational only, not investment advice. We won't talk about anyone's personal holdings, and we won't name stocks to buy.
+# Roadmap
+Rhea: Here's the roadmap. Chapter one, opening statements. Chapter two, round one on the evidence: Sharpe's arithmetic and the scoreboards from SPIVA and Morningstar.
+Dev: Chapter three, round two: skill versus luck, with Fama and French. Chapter four, round three: Bessembinder's skew and the famous bets, including Berkshire itself.
+Rhea: Chapter five, where the sources don't settle this. Chapter six, each of us concedes one point, and you get a listener scorecard. Then a three-question quiz.
+Dev: And a callback. In our Market Story, How the Fed Moves Markets, the pearl was, react to the surprise, not the headline. Hold onto that. Today's headline numbers need the same discipline.
+# Chapter 1: Opening statements
+Rhea: My opening. An index fund follows a passive strategy designed to match a market index. It owns the whole market at market weights, charges very little, and never has to be right about any single company.
+Rhea: The case rests on three things. Arithmetic says active investors as a group must trail after costs. Scoreboards say most active funds do trail, and the longer you look, the worse it gets. And the market's gains come from a tiny number of stocks you can't reliably pick in advance.
+Dev: My opening. Averages are not destinies. Nobody owns the average active fund. A concentrated investor owns a specific portfolio, and the evidence on averages says very little about a specific, cheap, well-researched book.
+Dev: My case also rests on three things. Skill exists before fees, even Fama and French find it. Stock returns are wildly skewed, so a few winners can carry a whole portfolio. And the most celebrated record in investing belongs to a concentrated investor.
+Rhea: Pause and predict. Over fifteen years ending in twenty twenty-four, what share of active large-cap US funds do you think beat the S and P five hundred? Pause here.
+Dev: The answer is ten point five percent. About one in ten.
+Rhea: Push-back time, Dev. If nine in ten lose over fifteen years, why isn't that the end of the debate?
+Dev: Because that's funds, not concentrated investors. Many of those funds hold over a hundred stocks, hug the benchmark, and charge fees. You've measured expensive near-index funds and called it a verdict on conviction.
+Rhea: Pearl: the index is the average of everyone. Beating it means beating other investors, after paying more than they do.
+Dev: Memory hook: before costs, a tie. After costs, a tax. I'll accept the hook. I'll argue about who pays the tax.
+Rhea: One misconception to clear first. People say index funds win because markets are perfectly efficient. My case doesn't need that. Even in a market full of mispricings, the average active dollar still trails after costs.
+Dev: And efficiency matters for my side. The question isn't whether the average active investor wins. It's whether a specific, disciplined investor can find the mispricings. That's a different question, and it's the one I'm answering.
+Rhea: Recap. I say the arithmetic, the scoreboards and the skew favor the index. Dev says averages hide the investors he cares about. Next, round one, where we test the arithmetic.
+# Chapter 2: Round one, the arithmetic and the scoreboards
+Rhea: In nineteen ninety-one, William Sharpe published a short essay called The Arithmetic of Active Management. No regressions. Just addition.
+Rhea: Every dollar in a market is held passively or actively. Passive dollars earn the market return before costs. The market is the average of both groups, so the active dollars, in aggregate, also earn the market before costs.
+Dev: And after costs?
+Rhea: After costs, the average active dollar must trail the average passive dollar. Sharpe says it holds for any time period. Vanguard calls the same idea the zero-sum game: before costs, all excess returns add up to zero, and fees, spreads, commissions and taxes push everyone left.
+Dev: Push-back time. The arithmetic is about the average active dollar. It's silent on the shape of the distribution. A few active investors can still win big, as long as others lose.
+Rhea: Agreed, it's silent on who wins. That's why we need the scoreboards. SPIVA, from S and P Dow Jones Indices, counts every active fund alive at the start, including the ones that later merged or shut down.
+Dev: Which is fair. Survivorship bias is the oldest trick in fund marketing.
+Rhea: Data as of December thirty-first, twenty twenty-four. One year: sixty-five point two four percent of active large-cap funds trailed the S and P five hundred. Five years: seventy-six point two six. Ten years: eighty-four point three four. Fifteen years: eighty-nine point five.
+Rhea: And over those fifteen years, there was no category, stock or bond, where a majority of active managers outperformed.
+Dev: Pause and predict. Morningstar asks a tougher question: did the fund survive and beat the average passive fund in its own category, net of fees? Over ten years through twenty twenty-five, what share passed? Pause here.
+Rhea: Twenty-one percent. About one in five.
+Rhea: Here's a worked example. Line up every active large-cap fund that existed fifteen years before December twenty twenty-four. Pick one at random. Your odds of picking one that beat the S and P five hundred were about one in ten, and that's before taxes.
+Dev: Before taxes, and before you know which one it was. I'll grant that random picking is a bad strategy. Nobody concentrated picks at random.
+Dev: Here's where I score. Morningstar also reports that long-term success rates were highest among bond and real estate funds. The case for indexing is strongest in US large caps, and weaker elsewhere.
+Rhea: Fair. Liquid, heavily researched markets are the hardest place to win. But the direction is the same everywhere: success shrinks as the horizon grows. In calendar twenty twenty-five, thirty-eight percent of three thousand one hundred forty active funds succeeded. Over ten years, twenty-one percent.
+Dev: Callback to Points Pearls. Points are only worth the best redemption, and sometimes cash beats points. Same idea here: the index is the cash option. My job is proving the redemption is worth the hassle.
+Rhea: Pearl: read the fifteen-year row, not the one-year row. Time is what exposes costs.
+Dev: Memory hook: one year flatters, fifteen years matter.
+Rhea: Recap. Arithmetic says active trails after costs on average. SPIVA and Morningstar show it, getting worse with time, with some relief in bonds and real estate. Next, Dev's best ground: skill.
+# Chapter 3: Round two, skill versus luck
+Dev: If thousands of managers flipped coins for twenty years, some would look like geniuses. In twenty ten, Eugene Fama and Kenneth French built that coin-flip world in a computer.
+Dev: They took three thousand one hundred fifty-six US equity funds from nineteen eighty-four to two thousand six, and ran ten thousand simulations where every fund's true skill was set to zero. Then they compared the real world to the luck-only world.
+Rhea: And for investors, net of fees, the result was grim. The aggregate portfolio of active funds trailed its benchmarks by about zero point eight one to one point zero percent a year. Roughly the expense ratio. Sharpe's prediction, almost to the decimal.
+Dev: But look at gross returns, before fees. There, Fama and French find real skill, good and bad. They estimate the spread of true alpha at about one point two five percent a year.
+Rhea: Pause and predict. Before fees, what share of funds have true alpha above two point five percent a year? Pause here.
+Dev: About two point three percent. Roughly two funds in a hundred.
+Rhea: That's my point. Skill exists, it's modest, and it's rare. Fewer than sixteen percent have alpha above one point two five percent a year, even before expenses.
+Dev: Push-back time, Rhea. Rare isn't zero. And the test has limited power. A handful of truly exceptional investors would barely move the distribution of three thousand funds.
+Rhea: True. Here's the honest part: the far right tail of net results looks roughly like chance, which hints some managers do cover their costs. But when they built a portfolio of the funds with the best records, its true net alpha was close to zero.
+Dev: So skill may exist, but you can't buy it off a track record.
+Rhea: Which busts a common misconception: that a ten-year record proves skill. With thousands of funds, plenty of ten-year records are luck. A record is evidence, not proof, and it decays.
+Dev: I'll accept that for fund records. A concentrated investor can judge a process, not just a return stream. But I admit that's harder to test, and the papers we have don't test it.
+Rhea: That's the sources-don't-settle-this point. One Vanguard study on persistence points the same way, but it's a single source in our packet, so we'll call it suggestive, not settled.
+Dev: Pearl: before fees, skill exists. After fees, it mostly disappears. In advance, it's hard to find.
+Rhea: Memory hook: exists, erased, elusive.
+Dev: Callback to our Deep Dive on anti-VEGF therapy. The lesson there was: write down the last dry interval, the number every new drug has to beat. Here, the number every manager has to beat is the cheap index, after fees.
+Rhea: Recap. Aggregate active returns trail by about the fees. Real skill is small and rare before fees, and hard to identify in advance. Next, round three: the skew, which both of us want to claim.
+# Chapter 4: Round three, the skew and the famous bets
+Rhea: In twenty eighteen, Hendrik Bessembinder asked whether stocks outperform Treasury bills. For the typical stock over its lifetime, no.
+Rhea: Using every US common stock in the CRSP database from nineteen twenty-six to twenty sixteen, only forty-two point six percent beat one-month Treasury bills over their lifetimes. More than half had negative lifetime returns. The median stock was listed for just seven and a half years.
+Dev: And here's the part I love. One thousand ninety-two firms out of twenty-five thousand three hundred thirty-two, about four percent, created all of the net wealth in the US stock market. About thirty-five trillion dollars.
+Rhea: Five firms alone made ten percent of it. Ninety firms made more than half. The other ninety-six percent of companies, together, roughly matched Treasury bills.
+Dev: Pause and predict. What share of individual stocks beat the value-weighted market over their lifetimes? Pause here.
+Rhea: Thirty point eight percent. Fewer than one in three.
+Rhea: So my reading: if you hold five stocks, each one is more likely than not to trail the market. The index can't miss the giants. A five-stock portfolio can miss all of them. Bessembinder himself says the skew helps explain why poorly diversified strategies usually underperform.
+Dev: Push-back time. The same skew is my prize. Diversification guarantees you own the losers. A concentrated investor who owns even one of those giants early can beat the index by a mile.
+Rhea: Can. The mean is made by the few, but the median concentrated portfolio lives in the body, not the tail.
+Dev: People hear that most stocks lose and conclude stock picking must be easy. Just avoid the losers.
+Rhea: That's the misconception. Losers aren't labeled in advance, and the eventual giants often looked expensive or speculative early on. A stock can lose at most all of its value but gain many times over. That asymmetry is the skew.
+Dev: Which brings us to the bet. Buffett versus Protégé Partners, two thousand eight through two thousand seventeen. Five funds-of-funds, holding more than a hundred hedge funds, against a Vanguard S and P five hundred fund.
+Rhea: Through twenty sixteen, a million dollars in the funds-of-funds had gained two hundred twenty thousand dollars. The index fund had gained eight hundred fifty-four thousand. Final ten-year gain: one hundred twenty-five point eight percent versus about thirty-six.
+Dev: But the bet was about expensive hedge funds. Two percent of assets plus twenty percent of profits, with a second layer on top. Buffett put fixed fees at roughly two and a half percent a year. That's a test of fees, not of conviction.
+Rhea: Which is my whole argument. Fees compound every year.
+Dev: And the first year is worth remembering. In two thousand eight the index fund fell thirty-seven percent, and every fund-of-funds lost less. Hedging helped in a crash. It just cost too much the rest of the decade.
+Rhea: The prize money tells the same story. Girls Inc. of Omaha ended up with about two point two million dollars, partly because the collateral was switched from Treasuries into Berkshire stock along the way.
+Dev: Then let me call my witness. Berkshire Hathaway, nineteen sixty-five through twenty twenty-four: nineteen point nine percent a year, versus ten point four for the S and P five hundred with dividends. An overall gain of five million five hundred two thousand two hundred eighty-four percent, versus thirty-nine thousand fifty-four.
+Rhea: An extraordinary record. And one record. For every Berkshire, how many concentrated investors do we never hear about?
+Dev: Pearl: in a skewed market, the typical concentrated portfolio does worse than the average portfolio, and the rare one does far better.
+Rhea: Memory hook: the mean is made by the few. And for the bet: bet on the fees, not the stars.
+Dev: Recap. Stock returns are extremely skewed. That skew explains why indexes win on average and why a rare concentrated investor can win hugely. Buffett's bet indicts fees. Berkshire's record argues for exceptional concentration. Next, what the sources can't settle.
+# Chapter 5: Where the sources don't settle this
+Rhea: Let's be honest about the gaps. First: does real skill exist? Fama and French find some before fees, and a right tail that hints at it after fees, but no reliable way to identify it in advance.
+Dev: Second: is Berkshire skill or survivorship? The sources don't settle this. A sixty-year record is hard to call luck, but we remember the winners, not the concentrated investors who quietly lost.
+Rhea: Third: do winners persist? Our only persistence source here is one Vanguard study, so it stays unsettled.
+Dev: Fourth: does cheap active management change the odds? Morningstar reports a fee split that favors cheaper funds, but in our packet it's single-source, so we flag it rather than quote it.
+Rhea: Fifth: which markets favor active? It's confirmed that success rates differ, with bonds and real estate higher. Why they differ is not settled.
+Dev: And one more gap: none of these studies measures a disciplined individual with a written process, low turnover and low costs. That investor isn't in the fund databases. The evidence about them is mostly silence.
+Rhea: Silence cuts both ways. It isn't evidence that they win either. Until someone measures them, the base rates from the fund data are the best prior we have.
+Dev: Pause and predict. Which brokerage regulator publishes investor guidance on concentration risk? Pause here.
+Rhea: FINRA. They define concentration risk as amplified losses from holding a large portion of your portfolio in one investment, asset class or market segment.
+Dev: Push-back time. Isn't concentration risk only for people who own three stocks?
+Rhea: No. FINRA's own example is owning an individual tech stock, plus a tech fund, plus an index fund that already holds the same names. Many holdings, one bet. Owning lots of correlated things is still concentration.
+Dev: Pearl: decide the satellite size before you pick the satellite stocks.
+Rhea: Memory hook: core for the odds, satellite for the conviction.
+Dev: Recap. The sources agree on averages and on costs. They disagree, or go quiet, on finding skill in advance and on reading one exceptional record. That gap is where personal rules belong.
+# Chapter 6: Concessions and the listener scorecard
+Rhea: Concession time. I concede this, Dev. Skill is real before fees, and the skew means a rare concentrated investor can beat the index by a lot. Berkshire is not a statistical illusion I can wave away.
+Dev: And I concede this. For the average active dollar, Sharpe's arithmetic is unbeatable, and the scoreboards confirm it. If you can't explain why you'd be in the top tenth, the index is the default.
+Rhea: Pause and predict. In the core-and-satellite approach, which part should hold most of the money? Pause here.
+Dev: The core, the broad low-cost index. The satellite is deliberately limited, sized so that losing it wouldn't change your life.
+Rhea: Push-back time, one last time. Isn't core-and-satellite just a polite way of saying the index won?
+Dev: It's a way of saying the index wins the average and conviction gets a budget. That's what the evidence supports. I can live with that.
+Rhea: Listener scorecard. Round one, arithmetic and scoreboards: Rhea, clearly. Round two, skill versus luck: Rhea, narrowly, because skill exists but is hard to find.
+Dev: Round three, skew: split. It explains both the index's edge and the concentrated jackpot. The famous bets: Rhea on fees, Dev on Berkshire.
+Rhea: Pearl: costs and time are the two variables you control. Shrink one, lengthen the other.
+Dev: Memory hook: cheap, long, and boring beats clever, short, and costly, on average.
+Rhea: Final recap. One: active dollars trail after costs, on average. Two: most active funds trail, and it gets worse with time. Three: skill exists before fees but is hard to find.
+Dev: Four: stock returns are hugely skewed, which cuts both ways. Five: if you concentrate, size it on purpose, watch correlated holdings, and know why you expect to be in the top tenth.
+# Quiz
+Rhea: Three questions. Question one. In SPIVA's data as of December twenty twenty-four, what share of active large-cap funds trailed the S and P five hundred over fifteen years?
+Dev: Question two. In Bessembinder's study, what share of firms created all of the net wealth in the US stock market since nineteen twenty-six?
+Rhea: Question three. In Buffett's ten-year bet, what was the final gain for the index fund versus the funds-of-funds?
+Dev: Pause here and answer out loud.
+Rhea: Answer one: eighty-nine point five percent. One year flatters, fifteen years matter.
+Dev: Answer two: about four percent, one thousand ninety-two firms. The mean is made by the few.
+Rhea: Answer three: one hundred twenty-five point eight percent for the index, about thirty-six for the funds-of-funds. Bet on the fees, not the stars.
+Dev: That's the Debate on index funds versus concentrated bets. The book has the tables, the claims file and every source. Educational only, not investment advice.
+Rhea: Next time you're tempted by a hot idea, decide the size first, then ask why you'd be in the top tenth.

@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Cold open"
+  },
+  {
+   "startTime": 60.3,
+   "title": "Roadmap"
+  },
+  {
+   "startTime": 105.9,
+   "title": "Chapter 1: Opening statements"
+  },
+  {
+   "startTime": 258.1,
+   "title": "Chapter 2: Round one, the arithmetic and the scoreboards"
+  },
+  {
+   "startTime": 467.2,
+   "title": "Chapter 3: Round two, skill versus luck"
+  },
+  {
+   "startTime": 644.9,
+   "title": "Chapter 4: Round three, the skew and the famous bets"
+  },
+  {
+   "startTime": 898.6,
+   "title": "Chapter 5: Where the sources don't settle this"
+  },
+  {
+   "startTime": 1032.9,
+   "title": "Chapter 6: Concessions and the listener scorecard"
+  },
+  {
+   "startTime": 1156.7,
+   "title": "Quiz"
+  }
+ ]
+}
