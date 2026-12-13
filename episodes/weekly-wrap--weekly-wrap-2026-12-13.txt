@@ -1,0 +1,90 @@
+# Cold open
+Rhea: Thursday, December tenth. The November inflation report lands at eight thirty in the morning, and it matches forecasts on the headline numbers. No surprise.
+Dev: And by the close, the S and P five hundred is down two point nine one percent. The Dow loses more than fifteen hundred points. So if inflation wasn't the problem, what was?
+Rhea: That's one of five stories this week. I'm Rhea, and this is the Weekly Wrap, covering December sixth through the thirteenth, twenty twenty-six.
+Dev: I'm Dev, the skeptic. My job is to ask whether any of this changes what you do on Monday. Educational only, not investment advice.
+# Roadmap
+Rhea: Here's the roadmap. Chapter one, the Fed raises rates. Chapter two, the inflation print and the selloff that followed.
+Dev: Chapter three, a sustained-release drug for wet A M D gets Fast Track. Chapter four, home O C T gets its own F D A device class.
+Rhea: Chapter five, an Amex offer that pays Delta's fee for moving Sky Miles. Chapter six, one Myth or Fact, then a three-question quiz and what to listen to next.
+# Chapter 1: The Fed hikes to four to four and a quarter percent
+Rhea: Wednesday, December ninth, two p m Eastern. The F O M C released a statement approved twelve to zero. It raised the federal funds target range by a quarter point, to four to four and a quarter percent.
+Dev: Pause and predict. Before you hear the projections: did the Fed signal it was done, or that more hikes are coming? Pause here.
+Rhea: More are coming. The dot plot, the officials' anonymous rate projections, points to two more hikes in twenty twenty-seven. CNBC and Reuters both reported that.
+Dev: Push-back time. I keep hearing the committee was one vote away from three hikes. Is that real?
+Rhea: CNBC reported nine officials see two hikes and eight see three. That split comes from one outlet's reading, and we couldn't confirm it independently. So the sources don't settle that detail. Two more hikes is the solid part.
+Dev: Why did they move at all?
+Rhea: Their own words. Activity expanding at a strong pace, inflation elevated, and a hike to support a timely return to the two percent goal. J P Morgan Asset Management noted they gave no explicit guidance on the timing or size of further tightening.
+Dev: Callback. In our Market Story on how the Fed moves markets, the pearl was, react to the surprise, not the headline. The hike was expected. The path was the surprise.
+Rhea: Exactly. Pearl: the decision was expected; the path was the news.
+Dev: So what for Akaanksh? Margin balances and cash yields key off this range first. A quarter point on a hypothetical ten thousand dollar balance is twenty-five dollars a year. Your broker sets the actual rate.
+Rhea: Memory hook: range, vote, path. Four to four and a quarter, twelve to zero, two more.
+Dev: Recap. The Fed raised to four to four and a quarter percent, unanimously. Projections point to two more hikes next year. The exact split among officials is single-source.
+# Chapter 2: Inflation in line, stocks not
+Rhea: Thursday morning, the Bureau of Labor Statistics reported November consumer prices. The index fell zero point one percent on the month, and rose three point seven percent over twelve months.
+Dev: Core, without food and energy?
+Rhea: Up zero point two percent on the month and two point nine percent on the year. Gasoline fell eight point six percent and drove the monthly drop. Morningstar noted all of that matched consensus.
+Dev: Pause and predict. In-line inflation, the day after a hike. Do stocks rally, drift, or fall hard? Pause here.
+Rhea: They fell hard. The same day, Nscale said it would pause work on a West Virginia data center while it sought financing. Reuters reported the S and P fell two point nine one percent, to seven thousand forty-six point five seven.
+Dev: And the Dow dropped one thousand five hundred eighty-six points, three point one three percent. That's a financing story, not an inflation story.
+Rhea: Right. For the week, the S and P closed Friday at seven thousand sixty-six point one seven, down three point one six percent. The Dow fell three point four eight percent, the Nasdaq two point four eight.
+Dev: Push-back time. One data center pausing knocks three percent off the market? That sounds like an excuse journalists attach after the fact.
+Rhea: Fair challenge. Reuters also cited the Fed's projected hikes and year-end tax-loss selling. The pause was the trigger they named. Whether this is a one-week scare or something longer, the sources don't settle.
+Dev: Callback to our index funds Debate. The pearl was, read the fifteen-year row, not the one-year row. One bad week is the one-year row on fast-forward.
+Rhea: Pearl: in-line data cannot rescue a market that is worried about something else.
+Dev: Memory hook: print, pause, plunge. The C P I print, the Nscale pause, the S and P plunge.
+Rhea: Recap. November C P I was three point seven percent year over year, as expected. Stocks fell sharply on the financing scare. The S and P lost three point one six percent for the week.
+# Chapter 3: Axpaxli gets Fast Track for wet A M D
+Rhea: Monday, December eighth. Ocular Therapeutix announced F D A Fast Track designation for Axpaxli, an axitinib intravitreal implant, also called OTX-TKI, for wet A M D. They've started a rolling N D A under the five-oh-five b two pathway.
+Dev: Remind me what makes it different from aflibercept.
+Rhea: Axitinib is a tyrosine kinase inhibitor. It blocks V E G F receptor signalling inside the cell. Aflibercept traps the V E G F ligand outside the cell. And the implant releases drug over months. The bet is durability.
+Dev: Pause and predict. After one implant versus one aflibercept injection, what share of patients maintained vision at week thirty-six? Pause here.
+Rhea: Seventy-four point one percent in the SOL-1 phase three trial, with a p value of zero point zero zero zero six. At week fifty-two, sixty-five point nine percent. Both the company release and Healio report those.
+Dev: Push-back time. What did aflibercept get? A number without its comparator is a sales pitch.
+Rhea: Agreed. Healio reports fifty-five point eight percent at week thirty-six for aflibercept. But the company's own risk differences don't equal simple subtraction, probably adjusted estimates. So the comparator numbers are single-source. The sources don't settle the exact gap.
+Dev: Callback to our Anti-V E G F deep dive. The pearl from CATT was, regimen beat molecule. Here the regimen is one dose versus one dose.
+Rhea: Which is why you ask, durable against what schedule? Pearl: single-dose superiority is a durability claim. Ask how long, and against what.
+Dev: Memory hook: T K I, the kinase, inside.
+Rhea: Recap. Axpaxli got Fast Track on December eighth, with a rolling N D A underway. SOL-1 showed seventy-four point one percent maintaining vision at week thirty-six after one implant. Comparator rates are single-source.
+# Chapter 4: Home O C T gets its own device class
+Rhea: Wednesday, December ninth, the Federal Register published an F D A final order. It created a device type called the home monitoring ophthalmic imaging device. Class two, special controls, at twenty-one C F R eight eight six point one six zero zero.
+Dev: The story behind it?
+Rhea: It formalizes the De Novo classification of Notal Vision's home O C T system, marketed as SCANLY, authorized for neovascular A M D. The classification has actually applied since May fifteenth, twenty twenty-four. This order codifies it.
+Dev: Pause and predict. Why would a competitor care about a paperwork order? Pause here.
+Rhea: Because the device type is now class two, later home imaging systems can seek five-ten k clearance using it as a predicate, instead of filing their own De Novo. The regulation names no modality and no disease.
+Dev: Push-back time. So patients skip clinic and scan at home. Isn't that a threat to the practice?
+Rhea: The special controls answer that. Labeling must warn the device should not be used to replace or delay in-office assessment. It stays prescription-only, and it is not exempt from five-ten k. Training and human factors testing are required.
+Dev: Callback to chapter three. A durable implant plus home monitoring is the same idea from two sides: fewer blind gaps between visits.
+Rhea: Pearl: home O C T extends the clinic's eyes between visits; it does not replace the visit.
+Dev: Memory hook: De Novo makes a door; five-ten k walks through it.
+Rhea: Recap. F D A codified home ophthalmic imaging as class two on December ninth. Followers can use the five-ten k route. Labels must warn against replacing or delaying in-office care.
+# Chapter 5: Amex pays Delta's Sky Miles transfer fees
+Rhea: Also December ninth. Your Mileage May Vary and InsideFlyer reported a targeted Amex Offer covering the fees Delta charges to move Sky Miles to another member, up to three hundred thirty dollars.
+Dev: What does Delta normally charge?
+Rhea: Thirty dollars per transaction plus one cent per mile, in one-thousand-mile steps, up to thirty thousand miles at a time. Amex covers both parts if you enroll and pay on Delta's U S site by December thirty-first.
+Dev: Pause and predict. You need to move thirty thousand miles. One transfer or three transfers of ten thousand? Pause here.
+Rhea: One. Thirty thousand miles costs exactly three hundred thirty dollars, the full credit. Three ten-thousand-mile transfers cost three hundred ninety, because the thirty-dollar fee repeats.
+Dev: Push-back time. Targeted offers are a lottery. Why spend airtime on something he might not even see?
+Rhea: Because the check takes a minute. Akaanksh holds a Delta Sky Miles Reserve, and pooling miles with Shruti for a specific award is exactly this use. It was found on a Delta co-branded card. Taxes aren't named as covered.
+Dev: Callback to Points Pearls. Only transfer when you have a specific award in hand. That still applies when the fee is free.
+Rhea: And timing: credits typically post within thirty days, but can take up to ninety days after the offer ends. Pearl: one transfer, sized to the award, by December thirty-first.
+Dev: Memory hook: thirty, thirty, three-thirty. Thirty-dollar fee, thirty thousand miles, three-hundred-thirty-dollar credit.
+Rhea: Recap. Amex covers Sky Miles transfer fees up to three hundred thirty dollars through December thirty-first. The fee is thirty dollars plus a cent a mile. One thirty-thousand-mile transfer uses it exactly.
+# Chapter 6: Myth or Fact, and listen next
+Dev: Myth or Fact. Fast Track means the F D A has decided the drug works.
+Rhea: Pause here and decide.
+Rhea: Myth. The F D A calls Fast Track a process to help development and speed review for serious conditions with unmet need. It brings more frequent meetings, possible eligibility for accelerated approval and priority review, and rolling review.
+Dev: Push-back time. Then why do companies trumpet it?
+Rhea: Because rolling review can save time, and for wet A M D, eligibility means showing potential advantages over existing treatments. But approval still needs the full application.
+Dev: Final recap. One, the Fed hiked to four to four and a quarter, with two more pencilled in. Two, in-line inflation, then a financing scare.
+Rhea: Three, Axpaxli has Fast Track, not approval. Four, home O C T has a class two path. Five, Amex will pay up to three hundred thirty dollars to pool Sky Miles.
+# Quiz
+Dev: Three questions. Question one. What target range did the Fed set on December ninth?
+Rhea: Question two. What event, not the inflation report, drove stocks down on December tenth?
+Dev: Question three. What is the maximum Amex credit for Sky Miles transfer fees, and the deadline?
+Rhea: Pause here and answer out loud.
+Dev: Answer one: four to four and a quarter percent. Range, vote, path.
+Rhea: Answer two: Nscale pausing a West Virginia data center while it sought financing. Print, pause, plunge.
+Dev: Answer three: three hundred thirty dollars, by December thirty-first. Thirty, thirty, three-thirty.
+Rhea: Listen next: our Market Story on how the Fed moves markets, for why the path matters more than the move. Then the Anti-V E G F deep dive, for where a T K I implant would fit.
+Dev: That's the Weekly Wrap. The book has the tables, the claims file and every source. Educational only, not investment advice.

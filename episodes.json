@@ -954,5 +954,97 @@
     "url": "https://plps.com/wp-content/uploads/2018/10/Bessembinder-DoStocksOutperfomTreasuryBills.pdf"
    }
   ]
+ },
+ {
+  "id": "weekly-wrap--weekly-wrap-2026-12-13",
+  "title": "Weekly Wrap \u00b7 Weekly Wrap: Markets, Ophthalmology and Travel News",
+  "format": "Weekly Wrap",
+  "topic": "Weekly Wrap: Markets, Ophthalmology and Travel News",
+  "date": "2026-12-13",
+  "file": "weekly-wrap--weekly-wrap-2026-12-13.mp3",
+  "bytes": 8959958,
+  "mime": "audio/mpeg",
+  "seconds": 747,
+  "summary": "This episode covers the week of December 6 to 13, 2026, analyzing the Fed's quarter-point rate hike, an AI-financing market selloff following an in-line inflation report, and key developments in ophthalmology including Axpaxli's Fast Track designation and home OCT classification. It also highlights a targeted Amex offer covering Delta SkyMiles transfer fees and clarifies common misconceptions about FDA Fast Track status.",
+  "key_points": [
+   "The FOMC raised the federal funds target range by a quarter point to 4 to 4.25 percent by a 12-0 vote, with projections pointing to two more hikes in 2027.",
+   "November consumer prices matched forecasts, with headline CPI at 3.7 percent year over year and core CPI at 2.9 percent.",
+   "Stocks fell sharply on December 10, with the S&P 500 losing 3.16 percent for the week, driven by a financing scare after Nscale paused a data center project.",
+   "Ocular Therapeutix received FDA Fast Track designation for Axpaxli, an axitinib intravitreal implant for wet AMD, with a rolling NDA underway.",
+   "The FDA codified home monitoring ophthalmic imaging devices as class II with special controls under 21 CFR 886.1600, establishing a 510(k) pathway.",
+   "A targeted Amex Offer covers Delta SkyMiles transfer fees up to $330 through December 31, 2026.",
+   "Fast Track is an expedited review and development process for serious conditions, not a determination by the FDA that a drug works."
+  ],
+  "pearls": [
+   "The Fed's rate decision was expected, but the projected path of future hikes was the news.",
+   "In-line economic data cannot rescue a market that is worried about an unrelated issue.",
+   "Single-dose superiority is a durability claim; always ask how long the effect lasts and against what comparator schedule.",
+   "Home OCT extends the clinic's eyes between visits, but it does not replace the in-office visit.",
+   "When leveraging transfer fee offers, execute one single transfer sized precisely to the specific award before the deadline."
+  ],
+  "quiz": [
+   {
+    "q": "What target range did the Federal Reserve set for the federal funds rate on December 9?",
+    "a": "4 to 4.25 percent"
+   },
+   {
+    "q": "What event, rather than the inflation report, drove stocks down on December 10?",
+    "a": "Nscale pausing a West Virginia data center while seeking financing"
+   },
+   {
+    "q": "What is the maximum Amex credit available for Delta SkyMiles transfer fees, and what is the deadline?",
+    "a": "$330, by December 31, 2026"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Federal Reserve, FOMC statement, December 9, 2026",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+   },
+   {
+    "title": "J.P. Morgan Asset Management, FOMC Statement: December 2026",
+    "url": "https://am.jpmorgan.com/us/en/asset-management/institutional/insights/portfolio-insights/fixed-income/fixed-income-perspectives/fomc-statement-december-2026/"
+   },
+   {
+    "title": "CNBC, Fed interest rate decision December 2026, December 9, 2026",
+    "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+   },
+   {
+    "title": "Reuters via Investing.com, Wall St tumbles around 3%, December 10, 2026",
+    "url": "https://www.investing.com/news/economy-news/wall-st-futures-drop-as-nvidia-warning-hawkish-fed-sap-sentiment-5078748"
+   },
+   {
+    "title": "Bureau of Labor Statistics, CPI November 2026, December 10, 2026",
+    "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm"
+   },
+   {
+    "title": "Morningstar, November CPI Report Shows Inflation at a 3.7% Annual Rate, December 10, 2026",
+    "url": "https://www.morningstar.com/economy/november-cpi-report-shows-inflation-37-annual-rate"
+   },
+   {
+    "title": "NPR, Inflation stays high at 3.7% in November, December 10, 2026",
+    "url": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve"
+   },
+   {
+    "title": "FXEmpire, The Week Ahead, December 13, 2026",
+    "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-oracle-micron-earnings-and-retail-sales-test-stocks-1651899"
+   },
+   {
+    "title": "TrendyVest, Stock Market Week Ahead, December 12, 2026",
+    "url": "https://www.trendyvest.com/news/stock-market-week-ahead-oracle-and-micron-earnings-ppi"
+   },
+   {
+    "title": "Ocular Therapeutix press release, December 8, 2026",
+    "url": "https://www.globenewswire.com/news-release/2026/12/08/3417066/0/en/ocular-therapeutix-announces-fda-fast-track-designation-and-initiation-of-nda-submission-process-for-axpaxli-in-wet-amd.html"
+   },
+   {
+    "title": "Healio, FDA fast tracks Axpaxli, December 10, 2026",
+    "url": "https://www.healio.com/news/ophthalmology/20261210/fda-fast-tracks-axpaxli-for-wet-agerelated-macular-degeneration"
+   },
+   {
+    "title": "Federal Register, Classification of the Home Monitoring Ophthalmic Imaging Device, December 9, 2026",
+    "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24981/medical-devices-ophthalmic-devices-classification-of-the-home-monitoring-ophthalmic-imaging-device"
+   }
+  ]
  }
 ]
