@@ -1,9 +1,15 @@
 {
- "minutes": 12.4,
- "wpm": 156,
+ "minutes": 13.9,
+ "wpm": 140,
  "wpm_ok": true,
  "silences_over_1.5s": [],
- "issues": [],
- "overall": "The audio is clean and well-produced with no noticeable defects.",
- "score_10": 10
+ "issues": [
+  {
+   "t": "07:37",
+   "severity": "minor",
+   "what": "mispronounced \"ophthalmic\" as \"opthalmic\""
+  }
+ ],
+ "overall": "The audio is generally clean with only one minor mispronunciation of a technical term.",
+ "score_10": 9
 }

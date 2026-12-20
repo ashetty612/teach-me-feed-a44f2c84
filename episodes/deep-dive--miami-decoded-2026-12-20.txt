@@ -1,0 +1,264 @@
+# Cold open
+Theo: Maya, picture the winter of eighteen ninety-four into ninety-five. Two hard freezes kill the orange groves as far south as West Palm Beach. And a woman on the Miami River supposedly sends Henry Flagler a bouquet of orange blossoms.
+Maya: Proof that her land survived the cold. Whether or not the bouquet story is literally true, the freezes were real, and Flagler changed his plans. By April of eighteen ninety-six his train reached Miami.
+Theo: And three months later, the city existed.
+Maya: July twenty-eighth, eighteen ninety-six. Three hundred sixty-eight voters met to incorporate. One hundred sixty-two of them were Black. Miami was born multiracial, on a train schedule, on top of a rock that drinks the ocean.
+Theo: A rock that drinks the ocean. Okay, you have my attention. This is a Deep Dive. Today we decode Miami: the ground, the people, the neighborhoods, the food, and the hurricanes.
+Maya: At an intermediate level, for someone who lives in and travels around Miami. Real numbers, real history, and honesty about where the sources disagree.
+# Roadmap
+Theo: Roadmap. Chapter one, geology and founding: the limestone, the aquifer, Julia Tuttle, Flagler, and the draining of the Everglades.
+Maya: Chapter two, the cultural waves: Bahamian pioneers, Cuban exiles and Mariel, Haitian Miami, and the newest arrivals. Chapter three, the neighborhoods, from Brickell to Key Biscayne.
+Theo: Chapter four, architecture and how the city moves: Art Deco, MiMo, Mediterranean Revival, the causeways, Metrorail and Brightline.
+Maya: Chapter five, the food ecosystem: ventanitas, griot, Nikkei, and stone crab season. Chapter six, hurricane season, Andrew, and why streets flood on sunny days.
+Theo: And chapter seven, the practical playbook: zones, insurance, a prep checklist, and a seasonal calendar. Then a myth or fact round and a three-question quiz.
+# Chapter 1: Geology and Founding
+Maya: Start with a true story. In eighteen ninety-four, Flagler had no immediate plan to extend his Florida East Coast Railway past West Palm Beach. The settlement on the Miami River was tiny. Mail came with men who walked the beach for days.
+Theo: So what flipped it?
+Maya: The freezes of eighteen ninety-four and ninety-five, plus a land deal. Julia Tuttle held land on the north bank of the river. William and Mary Brickell held the south bank. Together they offered Flagler hundreds of acres. He agreed to extend the railway, build a hotel on the river, and lay out the streets.
+Theo: The Royal Palm Hotel.
+Maya: Right. Now the ground. Southeast Florida's high ground is the Atlantic Coastal Ridge, a low spine of rock running from Palm Beach County down through Miami-Dade. Its surface rock is the Miami Limestone, which geologists used to call the Miami Oolite.
+Theo: Define oolite for me once, and then I promise I'll use it at dinner parties.
+Maya: An oolite is limestone made of ooids. Ooids are sand-sized balls of calcium carbonate that grow in concentric layers as they roll around in warm, shallow, agitated seawater, like the shoals of the Bahamas today. When the sea dropped, those shoals were stranded and cemented into rock.
+Theo: So Brickell sits on fossilized beach sand that looks like fish eggs.
+Maya: More or less. And that ridge is a few feet higher than the Everglades to the west, which is exactly why the first town hugged the bay.
+Theo: Pause and predict. If you live on porous rock next to the ocean, where does your drinking water come from? Pause here.
+Maya: From the rock itself. Under the city lies the Biscayne aquifer. The U.S. Geological Survey describes it as highly permeable limestone, shallow everywhere, underlying about four thousand square miles, and in its regional atlas the only drinking-water source for about three million people.
+Theo: Only source. That sounds fragile.
+Maya: The government agreed. In nineteen seventy-nine the EPA designated it a sole source aquifer, a legal flag that the region has no practical alternative. And the key word is unconfined. There's no impermeable lid. Rain soaks straight in, and the water table rises and falls quickly.
+Theo: Push-back time. Everyone says Miami was built on a swamp. You're telling me that's wrong?
+Maya: Mostly wrong. The original town was built on the ridge. The swamp, the Everglades, was to the west. Before drainage, water moved as a slow sheet from the Kissimmee River into Lake Okeechobee and south toward Biscayne Bay and Florida Bay.
+Theo: And then people drained it.
+Maya: In nineteen oh four, Napoleon Bonaparte Broward made draining the Everglades a central promise of his campaign for governor. Canals followed. The Geological Survey notes that canals concentrate what used to be sheetflow and that draining wetlands was their main purpose. Protection came later, with Everglades National Park in nineteen forty-seven.
+Theo: How big was that original sheet of water?
+Maya: The Park Service says almost eleven thousand square miles, but that's the only source we found for the figure, so the sources don't settle this. Treat it as a sense of scale.
+Theo: Here's my analogy. Miami is a sponge sitting in a shallow bathtub. Rain fills the sponge from above, the bathtub pushes in from the side, and canals are cuts that drain it fast.
+Maya: Good, and here's where it breaks. A sponge is uniform. The aquifer is a stack of thin, lens-like layers with very different permeability. The most productive units aren't even the surface oolite. Flooding and well behavior vary block by block.
+Theo: Worked example. Give me the founding numbers.
+Maya: The railway arrives in April eighteen ninety-six. About three months later, three hundred sixty-eight voters meet. One hundred sixty-two are Black, which is about forty-four percent of the founding electorate. Two winters earlier, Flagler had no plan to come at all.
+Theo: Frost, land swap, train, city. In one season.
+Maya: Pearl: in Miami, the ground is the aquifer. What you stand on is what you drink, and what the sea pushes into.
+Theo: And the mnemonic: Frost, Flagler, Founding. The freezes, the April train, the July vote.
+Maya: Recap. Miami sits on porous Miami Limestone along the Atlantic Coastal Ridge, above the shallow, unconfined Biscayne aquifer, a sole source aquifer since nineteen seventy-nine. Freezes pushed Flagler south, the train arrived in April eighteen ninety-six, and the city incorporated that July with a multiracial electorate.
+Maya: Drainage reshaped the Everglades until a national park protected part of it in nineteen forty-seven.
+Theo: One footnote before we move on. What day did the first train actually arrive?
+Maya: The sources give April thirteenth, April fifteenth, or April twenty-second, which was the first passenger train. The sources don't settle this. April eighteen ninety-six is firm.
+Theo: Next up, the people who came on those trains, and on boats.
+# Chapter 2: Cultural and Demographic Waves
+Maya: True story. Between April and October of nineteen eighty, about one hundred twenty-five thousand Cubans crossed from Mariel Harbor to South Florida, in boats of every size. In the same year, about twenty-five thousand Haitians arrived too.
+Theo: In six months.
+Maya: In six months. FIU's own tally for Mariel is one hundred twenty-four thousand eight hundred, so about one hundred twenty-five thousand is solid. But Mariel was the third chapter of the Cuban story, not the first. And the first non-Native chapter of Miami's human story was Bahamian.
+Theo: Take me to Coconut Grove.
+Maya: The Grove is Miami's oldest neighborhood. In the early eighteen-eighties, Charles and Isabella Peacock opened an inn near the bay, and many of the workers were Black Bahamians. One source says eighteen eighty-two, another eighteen eighty-three. The sources don't settle the exact year.
+Theo: What did Bahamians bring that mattered?
+Maya: Skills that fit the rock. Building with local coral limestone, and growing tropical crops. Bahamian laborers helped the Merrick family clear land west of the Grove, and Bahamian stonemasons later helped build Coral Gables. Remember chapter one: the oolite is a building stone, and Bahamians knew how to work it.
+Theo: Callback noted. Now the Cuban waves.
+Maya: FIU's Cuban Research Institute breaks the exodus into phases. The early exile after the nineteen fifty-nine revolution. Then the Freedom Flights, two flights a day from Varadero, from December nineteen sixty-five to April nineteen seventy-three. Then Mariel in nineteen eighty. Then the rafter, or balsero, crisis in nineteen ninety-four.
+Theo: How many on the Freedom Flights?
+Maya: That's disputed. FIU counts two hundred sixty thousand six hundred. Other tallies say two hundred ninety-seven thousand three hundred eighteen. The sources don't settle this. Same for the early exile and balsero totals, where we have only one source each.
+Theo: Pause and predict. In today's Miami-Dade, what share of residents were born outside the United States? Pause here.
+Maya: Fifty-four point five percent, in the Census Bureau's twenty twenty to twenty twenty-four survey. More than half. And seventy point six percent of the county is Hispanic or Latino.
+Theo: Push-back time. Isn't Hispanic Miami basically Cuban Miami?
+Maya: Cuban Americans are the largest single group, and they shaped the politics and the food. But that seventy point six percent includes big Colombian, Venezuelan, Nicaraguan, Puerto Rican, Dominican, Honduran, Argentine and Peruvian communities. Doral has the nickname Doralzuela for a reason.
+Theo: And Haitian Miami?
+Maya: Haitian migration grew through the nineteen-seventies and eighties, often by boat, and often met with detention policies harsher than those applied to Cubans. A widely told story dates organized boat arrivals to a vessel that landed at Pompano Beach in December nineteen seventy-two, but we found one source, so the sources don't settle that origin story.
+Theo: Then the newest wave.
+Maya: Nicaraguans, Colombians and Venezuelans through the eighties to now, and after twenty twenty, a well-publicized arrival of finance and tech workers into Brickell and Wynwood. Which matters for chapter three, because each wave left a neighborhood.
+Theo: My analogy: it's a relay race. Each group hands the city to the next.
+Maya: Where it breaks: nobody hands anything off. The layers coexist, compete for housing and power, and blend. A better image is a sediment core. Each wave is a layer, and you can date it by reading street signs, menus and church names.
+Theo: Worked example. Make the census real.
+Maya: The county's twenty twenty census count was two million seven hundred one thousand seven hundred sixty-seven. The twenty twenty-five estimate is two million eight hundred two thousand twenty-nine. At fifty-four point five percent foreign-born, that's about one point five three million people born abroad.
+Theo: And Mariel against today's county?
+Maya: About one hundred twenty-five thousand people is roughly one Mariel arrival for every twenty-two residents today. A single summer, still visible in the census table.
+Theo: And the City of Miami alone?
+Maya: Four hundred forty-two thousand two hundred forty-one at the twenty twenty census. The county is the real metro, about six times larger.
+Maya: Pearl: in Miami, migration is not history, it is the census table. More than half the county is foreign-born.
+Theo: Mnemonic: Bahamas built, Havana fueled, Haiti flavored, the world refreshed.
+Maya: Recap. Bahamian and Northern settlers founded Coconut Grove in the early eighteen-eighties, and Bahamian masons helped build Coral Gables. Cuban exile came in phases from nineteen fifty-nine, including the Freedom Flights and about one hundred twenty-five thousand people in the nineteen eighty Mariel boatlift, alongside about twenty-five thousand Haitians.
+Maya: Today the county is seventy point six percent Hispanic and fifty-four point five percent foreign-born.
+Theo: Now let's walk those layers, street by street.
+# Chapter 3: Neighborhoods Decoded
+Theo: True story for chapter three. In two thousand nine, a developer named Tony Goldman, who had already helped revive SoHo in New York and Ocean Drive on Miami Beach, turned the blank walls of his Wynwood warehouses into an open-air street art museum.
+Maya: With curator Jeffrey Deitch. Wynwood had been a garment and warehouse district whose factories emptied out as manufacturing moved offshore. The Wynwood Walls turned it into one of the most photographed blocks in America.
+Theo: So neighborhoods here can flip fast. Give me the rule for why.
+Maya: Three variables. The ground and water from chapter one, the migration layer from chapter two, and a land-use decision that either freezes a place or unleashes it. Put every neighborhood on a two-by-two grid: high ground or low ground, and frozen rules or fluid redevelopment.
+Theo: Start with Brickell.
+Maya: The old Brickell family land on the south bank of the Miami River. Today it's the financial district and the densest residential cluster: towers, rooftop bars, Brickell City Centre, and the free Metromover. Highish ground, fluid rules. Best on weeknights and for weekend brunch.
+Theo: Downtown, just north of the river.
+Maya: Bayfront Park, the Kaseya Center, the Arsht Center, and Museum Park with the Pérez Art Museum and Frost Science. Go on an event night or a museum morning.
+Theo: Wynwood and the Design District.
+Maya: Wynwood is murals, breweries, galleries, and nightlife, best from late afternoon into night. The Design District next door is developer-curated luxury: fashion flagships, design showrooms, public art, and serious dining. Save it for a weekday stroll or an anniversary dinner.
+Theo: Coral Gables.
+Maya: George Merrick's planned City Beautiful, incorporated April twenty-ninth, nineteen twenty-five. Mediterranean Revival everywhere, banyan streets, the Biltmore, Miracle Mile, and the Venetian Pool, carved from a coral rock quarry. High ground, frozen rules. A perfect slow Sunday.
+Theo: Coconut Grove, which you already told me is the oldest.
+Maya: Early eighteen-eighties, with Bahamian roots in the West Grove along Charles Avenue. Bayfront parks, sailing, The Barnacle, CocoWalk. Best for a morning walk and lunch by the marina.
+Theo: Little Havana and Little Haiti.
+Maya: Little Havana runs along Calle Ocho, Southwest Eighth Street: Domino Park, Ball and Chain, cigar rollers, and further west, Versailles. Afternoons are best. Little Haiti sits north of Wynwood: botanicas, the Little Haiti Cultural Complex, and Haitian restaurants. Sunday lunch is the move.
+Theo: Pause and predict. Little Haiti is miles from the beach. Why would developers suddenly want it? Pause here.
+Maya: Because it sits on relatively high ground. Remember the ridge. As flood risk and insurance costs rise near the water, higher inland land looks more valuable, and that drives development pressure and concern about displacing longtime residents.
+Theo: Push-back time. Isn't that just a theory people throw around?
+Maya: It's a fair challenge. The elevation is real, and the pressure is widely reported, but how much of it is flood risk versus ordinary gentrification is hard to separate. I'd call it a strong hypothesis, not a measured fact.
+Theo: Okay. Now the islands.
+Maya: Miami Beach is a barrier island. South Beach has the Art Deco district, Ocean Drive, and Lincoln Road. Mid-Beach has the big MiMo hotels. North Beach is quieter. Low ground, and in South Beach, frozen by historic rules. Go early in the morning for the sand, and at sunset on the bay side.
+Theo: And Key Biscayne.
+Maya: Across the Rickenbacker Causeway. Crandon Park, Bill Baggs Cape Florida State Park and its lighthouse, and a village feel. Low ground with one road in and out, which we'll come back to in the playbook.
+Theo: Here's my analogy. Miami is a set of islands connected by traffic.
+Maya: It helps, because each neighborhood has its own rules. But it breaks underground: every neighborhood shares the same aquifer and the same storm risk. No neighborhood is an island when the water rises.
+Theo: And a misconception I had for years. Miami Beach is part of Miami.
+Maya: It isn't. Miami Beach is its own city, with its own government and police. So are Coral Gables and Key Biscayne. When people say Miami, they usually mean a county patchwork of cities and unincorporated areas.
+Theo: Worked example. Plan me a Saturday for two.
+Maya: Coffee in Coconut Grove, the early eighteen-eighties neighborhood. Midday swim at the Venetian Pool and lunch in Coral Gables, incorporated nineteen twenty-five. Late afternoon in Wynwood, Walls since two thousand nine. Dinner in the Design District. All on or near the ridge, roughly along U S one and I ninety-five, so no causeway and no beach traffic.
+Theo: And no flooding, probably.
+Maya: Pearl: ridge neighborhoods are the old money and the safer ground. Barrier-island neighborhoods are the postcard and the surge risk.
+Theo: Mnemonic: Grove grew first, Gables got planned, Wynwood got painted.
+Maya: Recap. Each neighborhood reflects its ground, its migration layer, and its land-use rules. Ridge neighborhoods like the Grove and the Gables are older and higher, while Wynwood and Little Haiti are higher inland and changing fastest. South Beach and Key Biscayne are low barrier-island districts, and Miami Beach, Coral Gables and Key Biscayne are separate cities.
+Theo: Next, what these places look like, and how you get between them.
+# Chapter 4: Architecture, Causeways and How the City Moves
+Maya: True story. In the late nineteen-seventies, South Beach's nineteen-thirties hotels were shabby retirement housing, and many were slated for demolition. Barbara Baer Capitman and the Miami Design Preservation League fought back.
+Theo: And won?
+Maya: On May fourteenth, nineteen seventy-nine, the Miami Beach Architectural District was listed on the National Register of Historic Places as the nation's first urban twentieth-century historic district, with about eight hundred contributing buildings. The pastel Miami on every postcard exists because activists out-argued the bulldozers.
+Theo: Walk me through the three styles.
+Maya: Mediterranean Revival from the nineteen-twenties: barrel tile roofs, stucco, arches, loggias, courtyards. Coral Gables is the purest version, because Merrick's plan required it. Art Deco from the nineteen-thirties: symmetrical facades, eyebrow sunshades over windows, porthole windows, terrazzo floors, neon, glass block, and flamingos and waves as motifs.
+Theo: And MiMo.
+Maya: Miami Modern, the nineteen-fifties and sixties. Post-war resort glamour: cantilevers, cheese-hole cutouts, boomerang shapes, angled stilts, dramatic lobbies. Think Mid-Beach and North Beach hotels and the Biscayne Boulevard MiMo district.
+Theo: The city claims the world's largest collection of Art Deco buildings. True?
+Maya: That's the city's own claim, and we found no independent count, so the sources don't settle this. Plausible, but treat it as civic pride.
+Theo: Pause and predict. Were the Art Deco hotels always pastel? Pause here.
+Maya: Not mostly. Many were originally white with colored trim. The famous pastels are largely a revival-era repaint that television made iconic. Color is the least historical thing about them.
+Theo: Okay, movement. How does this city actually move?
+Maya: Picture a comb. Long north-south teeth: I ninety-five, U S one, the Palmetto, Metrorail, and the coastal rail line. Then a few thin east-west bridges across the bay: the MacArthur and Venetian causeways to South Beach, the Julia Tuttle to Mid-Beach, the Kennedy further north, and the Rickenbacker to Key Biscayne.
+Theo: Callback to Julia Tuttle. She got a causeway.
+Maya: She did. Metrorail began revenue service on May twentieth, nineteen eighty-four. It runs on an elevated guideway from Dadeland through Downtown and north, with a branch to the airport. Metromover is the free automated loop around Downtown and Brickell.
+Theo: Push-back time. Every local I know says Metrorail is useless.
+Maya: Its coverage is limited, that's fair. But for Downtown, Brickell by Metromover, Coconut Grove, Dadeland, and the airport, it works. And it's elevated, so it runs above street flooding. Useless is too strong; narrow is accurate.
+Theo: And Brightline?
+Maya: The private intercity train started South Florida service in twenty eighteen, Miami to Fort Lauderdale to West Palm Beach. It opened Miami-to-Orlando service on September twenty-second, twenty twenty-three. The route is about two hundred thirty-five miles, and the trip is about three to three and a half hours, depending on stops.
+Theo: Worked example. Is that fast?
+Maya: Divide about two hundred thirty-five miles by about three and a quarter hours and you get roughly seventy-two miles per hour, including stops. Not European high-speed rail, but competitive with driving once you add I ninety-five traffic, and you can work or read on board.
+Theo: Callback to our Points Pearls episode. When the cash fare is low, paying cash and saving your points often beats redeeming.
+Maya: Exactly the right instinct. Run the cents-per-point math before you burn points on a short train ride.
+Theo: My analogy for the causeways: they're the doors of a crowded room.
+Maya: That's useful, and here's the limit. Doors can be widened. Causeways are fixed, exposed to wind and surge, and the bridges close in high winds. In an evacuation, they're the bottleneck, not just the doorway.
+Maya: Pearl: before you pick a restaurant across the bay, pick the causeway. The bridge decides the night.
+Theo: Mnemonic: Mediterranean, Deco, MiMo. Twenties, thirties, fifties. Tile, eyebrow, cheese-hole.
+Maya: Recap. Three styles define the region: nineteen-twenties Mediterranean Revival in Coral Gables, nineteen-thirties Art Deco on South Beach, protected since May fourteenth, nineteen seventy-nine, and fifties-and-sixties MiMo in Mid-Beach and North Beach.
+Maya: The city moves on north-south corridors with a few causeways across the bay. Metrorail dates to nineteen eighty-four, and Brightline has linked Miami and Orlando since September twenty twenty-three.
+Theo: Now, the part of this episode I've been waiting for. Food.
+# Chapter 5: Miami's Food Ecosystem
+Maya: True story. In nineteen thirteen, a Hungarian-born waiter named Joe Weiss, sent south for his asthma, opened a small lunch counter on Miami Beach, before Miami Beach was even a city. He served fish sandwiches. Nobody thought the local stone crab was worth eating yet.
+Theo: And now Joe's Stone Crab is the institution.
+Maya: And its signature dish runs on a state fishing calendar. But let's start with the daily heartbeat. Miami food is three overlapping systems: the Cuban everyday, the diaspora kitchens, and the destination layer.
+Theo: The Cuban everyday. The ventanita.
+Maya: The walk-up coffee window, Miami's town square. Order a cafecito, a sweet concentrated shot of Cuban espresso. A cortadito is that shot cut with steamed milk. A colada is a larger pour with a stack of tiny cups for sharing, the office ritual.
+Theo: Where's the most famous window?
+Maya: Versailles, which opened in nineteen seventy-one and calls itself home of the best-known ventanita. Who invented the very first ventanita is murkier. One Miami Herald account traces it to a nineteen sixty-three remodel near Flagler Street, but that's a single source, so the sources don't settle this.
+Theo: Push-back time. Cuban coffee is just espresso with a lot of sugar. Why the reverence?
+Maya: Because of technique. The sugar is whipped hard into the first drops of espresso to make espumita, a pale foam that floats on top. That foam, not just the sweetness, is what makes a proper cafecito. Sugar dumped in afterward is a different drink.
+Theo: Fair. What do I eat with it?
+Maya: Croquetas, pastelitos de guayaba, a Cuban sandwich, or a medianoche on sweet bread. For lunch, lechón asado, ropa vieja, vaca frita.
+Theo: Now the diaspora kitchens.
+Maya: Callback to chapter two: each migration layer left a menu. Haitian cooking in Little Haiti and North Miami gives you griot, marinated pork that's cooked and then fried crisp, served with pikliz, a fiery pickled cabbage and Scotch bonnet relish that cuts the fat. Try diri ak djon djon, rice dyed dark by mushrooms.
+Theo: And Peruvian.
+Maya: Ceviche and the Nikkei style, the Japanese-Peruvian fusion that pairs raw-fish technique with leche de tigre, the citrus marinade. Then Venezuelan arepas and tequeños, Colombian bandeja paisa, Nicaraguan fritanga, Argentine grills across Doral, Kendall and Sweetwater.
+Theo: The destination layer. Michelin.
+Maya: The first Michelin Guide covering Miami, Orlando and Tampa launched in twenty twenty-two. In Miami it gave ten restaurants one star and one restaurant two stars, L'Atelier de Joël Robuchon. The guide updates every year, so check the current edition before you book.
+Theo: Pause and predict. When can you eat Florida stone crab from state waters? Pause here.
+Maya: October fifteenth to May first. Only claws may be harvested. The crab goes back in the water and can regrow the claw. And on the minimum claw size, the current wildlife commission page lists two and seven-eighths inches, while older references say two and three-quarters. The sources don't settle which figure a given guide uses, so trust the current rule.
+Theo: My analogy: stone crab is a renewable harvest. Take a claw, toss the crab back, it grows a new one.
+Maya: That's the idea, and here's where it breaks. Regrowth isn't guaranteed. A badly handled crab can die, and a regrown claw is often smaller. Sustainability depends on careful handling, not just the rule.
+Theo: Worked example. An anniversary week in mid-October.
+Maya: The season opens October fifteenth, so a stone crab dinner is on. But hurricane season runs until November thirtieth, so book refundable. Then stack rewards, the Points Pearls way: a card that earns extra on dining, linked to a dining rewards program on the same card. Your stone crab dinner can fund the next morning's cafecito.
+Maya: Pearl: order the colada when you're with friends. One shot, many tiny cups. It's Miami's social contract in a little foam cup.
+Theo: Mnemonic: claws come with the cool. The season opens October fifteenth as the heat breaks and closes May first as it returns.
+Maya: Recap. Miami food runs on three systems: the Cuban everyday of ventanitas and cafecito, the diaspora kitchens of Haitian griot and pikliz, Peruvian Nikkei and more, and the destination layer that Michelin first rated in twenty twenty-two.
+Maya: Stone crab is a claws-only fishery open from October fifteenth to May first in state waters. Versailles opened in nineteen seventy-one, and Joe's began as a nineteen thirteen lunch counter.
+Theo: And that calendar overlap with hurricane season is our bridge to the next chapter.
+# Chapter 6: Hurricane Season, Andrew and Sea-Level Mechanics
+Maya: True story. In the pre-dawn hours of Monday, August twenty-fourth, nineteen ninety-two, Hurricane Andrew crossed south Dade County. The National Hurricane Center's own radar was blown off the roof. In Homestead, one thousand one hundred sixty-seven of one thousand one hundred seventy-six mobile homes were destroyed.
+Theo: Almost all of them.
+Maya: More than ninety-nine percent. And ten years later, in two thousand two, NOAA re-analyzed the storm and raised its landfall winds from one hundred forty-five to one hundred sixty-five miles per hour. Andrew went from Category four to Category five.
+Theo: Give me the season basics first.
+Maya: The Atlantic season runs from June first to November thirtieth. Using the nineteen ninety-one to twenty twenty climate period, an average season has fourteen named storms, seven hurricanes, and three major hurricanes.
+Theo: And the categories.
+Maya: The Saffir-Simpson Hurricane Wind Scale. Category one is seventy-four to ninety-five miles per hour. Category two, ninety-six to one hundred ten. Category three, one hundred eleven to one hundred twenty-nine. Category four, one hundred thirty to one hundred fifty-six. Category five, one hundred fifty-seven or higher. Three and above are called major.
+Theo: Pause and predict. What kills the most people in a hurricane: the wind, or something else? Pause here.
+Maya: The water. The National Hurricane Center calls storm surge the leading cause of hurricane fatalities. And here's the catch: the Saffir-Simpson scale rates only maximum sustained wind. It does not account for storm surge, rainfall flooding, or tornadoes.
+Theo: Define storm surge once.
+Maya: Storm surge is ocean water pushed ashore by a storm's onshore winds. Storm tide is surge plus the normal tide. Surge can travel up rivers and canals, and seawater weighs about one thousand seven hundred pounds per cubic yard, which is why battering waves can demolish buildings that weren't designed for them.
+Theo: Back to Andrew. How strong at landfall?
+Maya: Category five, one hundred sixty-five miles per hour sustained, with a central pressure of nine hundred twenty-two millibars. It's one of only four Category five landfalls in the United States since nineteen hundred, along with the nineteen thirty-five Labor Day storm, Camille in nineteen sixty-nine, and Michael in twenty eighteen.
+Theo: And the surge?
+Maya: Its storm tide reached sixteen point nine feet at East Perrine. In Dade County, fifteen deaths were directly caused by the storm. And Andrew stayed the costliest natural disaster in U.S. history until Katrina thirteen years later.
+Theo: How costly, exactly?
+Maya: Here's where two government sources disagree. The nineteen ninety-three Hurricane Center report put U.S. damage near twenty-five billion dollars and counted twenty-five thousand five hundred twenty-four homes destroyed. The Miami weather office today says about twenty-six billion and about forty-nine thousand homes destroyed in south Dade. The sources don't settle this.
+Theo: Push-back time. If the damage was that bad, wasn't it just bad luck? A freak storm?
+Maya: Partly luck, partly construction. Investigations after Andrew found weak roof connections, unprotected windows and poor enforcement. That's why Miami-Dade and Broward became the High-Velocity Hurricane Zone, with the strictest testing in the state. In the large missile test, a nine-pound two-by-four strikes a window or shutter at fifty feet per second.
+Theo: That's why impact windows cost what they cost.
+Maya: Exactly. Now the sunny-day flooding. Callback to chapter one: the sponge. Because the Biscayne aquifer is porous and unconfined, the sea pushes into the ground from the side. When tides run high, groundwater rises, storm drains back up, and water can bypass a seawall from below.
+Theo: So king tides.
+Maya: The highest astronomical tides of the year, often in the fall. At the University of Miami's Virginia Key station, sea level has risen about zero point two eight inches per year in recent decades. The king tide of October twenty-seventh, twenty twenty-six reached two point seven seven feet above the NAVD eighty-eight datum.
+Theo: Is that a lot?
+Maya: It's about the same as the storm tides from Hurricane Irene in nineteen ninety-nine and Wilma in two thousand five. A sunny day this fall matched two old hurricanes.
+Theo: My analogy: storm surge is like a bathtub sloshing.
+Maya: Here's where it breaks. A slosh comes back. With a slow storm, surge penetrates farther inland and stays, and in Miami it also comes up through the limestone. It's less a slosh than a rising floor.
+Theo: Worked example.
+Maya: Compare two storms. A Category two at one hundred five miles per hour and a Category four at one hundred forty. The category jump tells you about roofs and windows. But a large, slow Category two arriving at high tide in October can push more water into a low barrier island than a small, fast Category four at low tide.
+Maya: Then add sea level. At about zero point two eight inches a year, a decade adds roughly two point eight inches to every tide and every surge.
+Maya: Pearl: category tells you about the roof; the zone tells you about the water. Evacuate from water, shelter from wind.
+Theo: Mnemonic: June to the end of November, remember, remember. And one-five-seven is the Category five line.
+Maya: Recap. The Atlantic season runs June first to November thirtieth, and the Saffir-Simpson scale rates only wind, while storm surge is the leading killer. Andrew hit on August twenty-fourth, nineteen ninety-two at one hundred sixty-five miles per hour, with a sixteen point nine foot storm tide, and it drove the High-Velocity Hurricane Zone code.
+Maya: Porous limestone lets the sea in from below, so king tides now flood streets on sunny days.
+Theo: So what do we actually do about it? Chapter seven.
+# Chapter 7: The Practical Miami Playbook
+Maya: True story, but a quiet one. Florida law requires insurers to offer hurricane deductibles of five hundred dollars, or two, five, or ten percent of the dwelling limit. Most people learn which one they have the morning after the storm.
+Theo: Let's learn it in December instead. Where do I start?
+Maya: Know your zone. Miami-Dade uses storm surge planning zones A through E. Zone A is at risk from Category one surge and higher. Zone B from Category two, C from three, D from four, and E from five. Barrier islands and low bayfront areas sit in the most exposed zones.
+Theo: Callback to chapter three. Key Biscayne, one road in and out.
+Maya: Right, and the Rickenbacker is exactly the kind of bottleneck that makes early evacuation matter. Look up every address you use, both your Miami places and anywhere Shruti stays, on the county zone map.
+Theo: Pause and predict. Does a standard homeowners or renters policy cover flood? Pause here.
+Maya: No. Wind damage falls under the windstorm or hurricane part of the property policy, after the hurricane deductible. Flood, meaning rising water from surge, rain, or king tides, needs a separate flood policy, for example through the National Flood Insurance Program.
+Theo: And I can buy that when the storm shows up on the map?
+Maya: That's the trap. New flood policies through the program generally have a thirty-day waiting period before they take effect, with exceptions such as coverage tied to a new mortgage. You can't buy it when the cone appears.
+Theo: Push-back time. My policy says hurricane coverage. Isn't that enough?
+Maya: It covers wind, after a percentage deductible. It doesn't cover flood. In Miami, the water is often the bigger bill. And mixed losses happen: wind tears the roof, rain follows, and adjusters argue over which policy pays. Photograph damage by cause.
+Theo: Worked example with real money.
+Maya: Take a hypothetical home insured for five hundred thousand dollars. A two percent hurricane deductible means you pay the first ten thousand dollars of wind damage. Five percent means twenty-five thousand. Ten percent means fifty thousand.
+Theo: That's a callback to our How the Fed Moves Markets episode, isn't it? Choosing how much risk to keep.
+Maya: It is. A higher deductible is like holding more risk for a lower premium. It's fine if you keep enough cash to cover it. And if a storm is twenty days out when you buy flood insurance, the thirty-day wait means you're not covered.
+Theo: My analogy: insurance here is a door with two locks. Wind and flood each need a key.
+Maya: Good, and where it breaks: the locks aren't independent. Many losses are mixed, so the door can jam between the two. Document everything, and know both policies before the season.
+Theo: Give me the checklist.
+Maya: In the off-season: know your zone, read both policies including the hurricane deductible, photograph your home and belongings, check shutters or impact windows, and trim trees. By June first: water and food for several days, medications, cash, a battery radio, power banks, fuel, and documents in a waterproof bag and in the cloud.
+Theo: And Nala.
+Maya: A pet plan: carrier, food, and records, and a list of pet-friendly places to stay. When a storm is forecast: fill the car, move it to higher ground because garages flood, secure loose items, and follow orders by zone, not by category.
+Theo: And the seasonal calendar?
+Maya: December to March is peak season and the best weather, with stone crab in season. Stone crab closes May first, and hurricane season opens June first. September and October are peak storm risk, with fall king tides. Stone crab reopens October fifteenth, and the season ends November thirtieth.
+Maya: Pearl: buy flood insurance before you need it. The thirty-day clock starts when you pay, not when the storm forms.
+Theo: Mnemonic: Zone, Deductible, Thirty. Know your zone, know your deductible, remember the thirty-day wait.
+Maya: Recap. Miami-Dade surge zones A through E link storm category to surge risk, and evacuation follows zones. Wind and flood are separate risks, with hurricane deductibles offered at five hundred dollars or two, five, or ten percent, and a thirty-day wait on new flood policies.
+Maya: Prep in the off-season and plan your year around peak season, storm season, and stone crab season.
+# Myth or Fact
+Theo: Myth or fact round. First: Miami was built on a swamp.
+Maya: Myth, mostly. The first town was built on the limestone ridge. The Everglades lay to the west and were drained later.
+Theo: Second: a Category one storm can't hurt me.
+Maya: Myth. Category measures wind only, and Miami-Dade Zone A is at risk from Category one surge.
+Theo: Third: Andrew was originally rated a Category four.
+Maya: Fact. The two thousand two re-analysis raised its landfall winds from one hundred forty-five to one hundred sixty-five miles per hour.
+Theo: Fourth: Miami Beach is a neighborhood of the City of Miami.
+Maya: Myth. It's a separate city on a barrier island, and so are Coral Gables and Key Biscayne.
+Theo: Fifth: stone crab season opens October fifteenth.
+Maya: Fact. It runs from October fifteenth to May first in state waters, and it's claws only.
+# Final recap
+Maya: Five points to keep. One, Miami sits on porous limestone over the Biscayne aquifer, so the ground is your water supply and the sea pushes in from below.
+Theo: Two, the city was founded on a railway deal in eighteen ninety-six and built in layers of migration: Bahamian, Cuban, Haitian, and global.
+Maya: Three, read neighborhoods by ground, migration layer, and rules. Ridge neighborhoods are older and higher, barrier islands are the postcard and the risk.
+Theo: Four, Miami food is the ventanita, the diaspora kitchens, and the destination layer, with stone crab from October fifteenth to May first.
+Maya: Five, category is wind, zone is water. Know your zone, your deductible, and the thirty-day flood wait.
+# Quiz
+Theo: Quiz time. Three questions. Question one: what does the Saffir-Simpson scale leave out?
+Maya: Question two: in what year did the EPA designate the Biscayne aquifer a sole source aquifer?
+Theo: Question three: what is the waiting period for a new flood insurance policy through the national program? Pause here.
+Maya: Answer one: storm surge, rainfall flooding, and tornadoes. It rates only maximum sustained wind, which is why surge zones, not categories, decide evacuation. That's the chapter six pearl.
+Theo: Answer two: nineteen seventy-nine. The ground is the aquifer, chapter one's pearl.
+Maya: Answer three: generally thirty days, with exceptions such as coverage tied to a new mortgage. Zone, Deductible, Thirty.
+Theo: That's Miami Decoded. Have a cafecito on us, and check your zone before June.
+Maya: Thanks for listening to Teach Me.

@@ -1,0 +1,53 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Cold open"
+  },
+  {
+   "startTime": 65.7,
+   "title": "Roadmap"
+  },
+  {
+   "startTime": 120.6,
+   "title": "Chapter 1: Geology and Founding"
+  },
+  {
+   "startTime": 414.7,
+   "title": "Chapter 2: Cultural and Demographic Waves"
+  },
+  {
+   "startTime": 714.1,
+   "title": "Chapter 3: Neighborhoods Decoded"
+  },
+  {
+   "startTime": 1043.4,
+   "title": "Chapter 4: Architecture, Causeways and How the City Moves"
+  },
+  {
+   "startTime": 1340.0,
+   "title": "Chapter 5: Miami's Food Ecosystem"
+  },
+  {
+   "startTime": 1636.0,
+   "title": "Chapter 6: Hurricane Season, Andrew and Sea-Level Mechanics"
+  },
+  {
+   "startTime": 2003.4,
+   "title": "Chapter 7: The Practical Miami Playbook"
+  },
+  {
+   "startTime": 2267.3,
+   "title": "Myth or Fact"
+  },
+  {
+   "startTime": 2321.6,
+   "title": "Final recap"
+  },
+  {
+   "startTime": 2368.6,
+   "title": "Quiz"
+  }
+ ]
+}

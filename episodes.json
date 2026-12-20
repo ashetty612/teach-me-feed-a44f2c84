@@ -1046,5 +1046,97 @@
     "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24981/medical-devices-ophthalmic-devices-classification-of-the-home-monitoring-ophthalmic-imaging-device"
    }
   ]
+ },
+ {
+  "id": "deep-dive--miami-decoded-2026-12-20",
+  "title": "Deep Dive \u00b7 Miami Decoded: Neighborhoods, History, Food and Hurricane Season",
+  "format": "Deep Dive",
+  "topic": "Miami Decoded: Neighborhoods, History, Food and Hurricane Season",
+  "date": "2026-12-20",
+  "file": "deep-dive--miami-decoded-2026-12-20.mp3",
+  "bytes": 29039206,
+  "mime": "audio/mpeg",
+  "seconds": 2420,
+  "summary": "This deep dive decodes Miami through its porous limestone geology, its migration layers from Bahamian to Caribbean waves, its distinct neighborhoods, architecture, and food ecosystem, and its hurricane and sea-level mechanics. It provides a practical playbook for understanding the city and preparing for storm season.",
+  "key_points": [
+   "Miami sits on the porous Miami Limestone along the Atlantic Coastal Ridge, resting above the unconfined Biscayne aquifer, which has been designated a sole source aquifer since 1979.",
+   "The city was founded on a railway agreement reached after the 1894-1895 freezes, bringing the first train in April 1896 and a multiracial incorporation vote on July 28, 1896.",
+   "Cultural waves include early Bahamian pioneers in Coconut Grove, decades of Cuban exiles (culminating in the 1980 Mariel boatlift), Haitian migration, and subsequent Latin American and global professionals.",
+   "Neighborhoods reflect a combination of ground elevation, migration history, and land-use rules, with older ridge areas like Coral Gables and Coconut Grove contrasting with barrier islands like South Beach.",
+   "Architectural styles include 1920s Mediterranean Revival, 1930s Art Deco (protected since May 1979), and 1950s to 1960s MiMo.",
+   "Transportation relies on north-south corridors and a limited number of east-west causeways, alongside Metrorail (started in 1984) and Brightline train service.",
+   "The food ecosystem spans daily ventanita cafecitos, diverse diaspora kitchens like Haitian griot, and the destination Michelin layer, operating alongside the October 15 to May 1 stone crab season.",
+   "Hurricane season runs from June 1 to November 30, with wind rated by the Saffir-Simpson scale and surge acting as the leading cause of fatalities, reinforced by Andrew's Category 5 landfall in 1992."
+  ],
+  "pearls": [
+   "Miami's ground is the aquifer: what you stand on is what you drink, and what the sea pushes into from the side.",
+   "Category tells you about the roof; the zone tells you about the water. Evacuate from water, shelter from wind.",
+   "Buy flood insurance before you need it; the thirty-day clock starts when you pay, not when the storm forms.",
+   "Before you pick a restaurant across the bay, pick the causeway. The bridge decides your night."
+  ],
+  "quiz": [
+   {
+    "q": "What does the Saffir-Simpson scale leave out?",
+    "a": "Storm surge, rainfall flooding, and tornadoes. It rates only maximum sustained wind, which is why surge zones, not categories, decide evacuation."
+   },
+   {
+    "q": "In what year did the EPA designate the Biscayne aquifer a sole source aquifer?",
+    "a": "1979."
+   },
+   {
+    "q": "What is the standard waiting period for a new flood insurance policy through the national program?",
+    "a": "Generally 30 days, with exceptions such as coverage tied to a new mortgage."
+   }
+  ],
+  "sources": [
+   {
+    "title": "NOAA National Hurricane Center, Saffir-Simpson Hurricane Wind Scale",
+    "url": "https://www.nhc.noaa.gov/aboutsshws.php"
+   },
+   {
+    "title": "NOAA National Hurricane Center, Tropical Cyclone Climatology",
+    "url": "https://www.nhc.noaa.gov/climo/"
+   },
+   {
+    "title": "NOAA National Hurricane Center, Storm Surge Overview",
+    "url": "https://www.nhc.noaa.gov/surge/"
+   },
+   {
+    "title": "Rappaport, E., Preliminary Report: Hurricane Andrew (NHC, updated 1993; Category 5 addendum 2005)",
+    "url": "https://www.nhc.noaa.gov/1992andrew.html"
+   },
+   {
+    "title": "NWS Miami, Hurricane Andrew",
+    "url": "https://www.weather.gov/mfl/andrew"
+   },
+   {
+    "title": "NOAA press release, Andrew upgraded to Category 5 (August 2002)",
+    "url": "https://www.nhc.noaa.gov/news/NOAA_pr_8-21-02.html"
+   },
+   {
+    "title": "USGS Ground Water Atlas HA 730-G, Biscayne aquifer",
+    "url": "https://pubs.usgs.gov/ha/ha730/ch_g/G-text4.html"
+   },
+   {
+    "title": "USGS, Miami Limestone (formerly Miami Oolite) unit description",
+    "url": "https://mrdata.usgs.gov/geology/state/sgmc-unit.php?unit=FLPSm%3B0"
+   },
+   {
+    "title": "EPA Region 4, Sole Source Aquifer Program",
+    "url": "https://archive.epa.gov/region4/water/groundwater/web/html/r4ssa.html"
+   },
+   {
+    "title": "NPS, Everglades National Park History and Culture",
+    "url": "https://www.nps.gov/ever/learn/historyculture/index.htm"
+   },
+   {
+    "title": "NPS, Biscayne National Park",
+    "url": "https://www.nps.gov/bisc/index.htm"
+   },
+   {
+    "title": "FIU Digital Collections, Minutes of the July 28, 1896 incorporation meeting",
+    "url": "https://dpanther.fiu.edu/record/1518"
+   }
+  ]
  }
 ]
