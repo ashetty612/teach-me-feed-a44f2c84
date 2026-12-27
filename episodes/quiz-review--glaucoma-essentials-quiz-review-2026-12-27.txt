@@ -1,0 +1,102 @@
+# Cold open
+Theo: Maya, quick one before we start. A patient's pressure reads twenty-two, and the cornea is thin. Is that pressure really twenty-two?
+Maya: Probably not. A thin cornea makes applanation read low, so the true pressure may be higher. Hold that thought, because it's question one of today's review.
+Theo: Ten questions, a pause before every answer, and callbacks to our earlier eye episodes.
+Maya: Here's the roadmap. Chapter one is intraocular pressure and the big pressure trials. Chapter two is OCT and structure. Chapter three is visual fields and function. Chapter four is SLT as first-line treatment. Then a three-question closing quiz.
+
+# Chapter 1: IOP and the pressure trials
+Maya: Question one. Goldmann applanation tonometry is still the clinical reference standard. How does corneal thickness distort it?
+Theo: Pause here and answer before Maya does.
+Maya: Thin corneas underestimate the pressure, and thick corneas overestimate it. That's why pachymetry belongs next to the pressure reading.
+Theo: So a thin cornea with a borderline pressure deserves more suspicion, not less.
+Maya: Exactly. Pearl: pressure is exposure, and the cornea is the lens you read it through.
+Theo: Question two. Pause and predict. In the Ocular Hypertension Treatment Study, treatment roughly halved conversion to glaucoma. From what, to what? Pause here.
+Maya: OHTS randomized sixteen hundred thirty-six people with ocular hypertension. The medication goal was at least a twenty percent pressure reduction, down to twenty-four or lower.
+Maya: Pressure fell by twenty-two point five percent with medication, versus four percent with observation. At sixty months, glaucoma had developed in four point four percent of the treated group, versus nine point five percent observed.
+Theo: So treatment roughly halved the conversion rate.
+Maya: Yes. But OHTS didn't say everyone with high pressure needs drops. It said consider treatment for those at moderate or high risk.
+Theo: Question three. Which baseline factors predict who converts? Pause here.
+Maya: Five factors: age, intraocular pressure, central corneal thickness, vertical cup-to-disc ratio, and pattern standard deviation on the visual field.
+Theo: Push-back time. Why not just use the pressure? It's the thing we treat.
+Maya: Because risk is multivariable. The same pressure means different things depending on age, corneal thickness, and the disc. The memory hook is ACT-VP: Age, Corneal Thickness, Tension, Vertical cup-disc ratio, PSD.
+Theo: Callback time. In our Case Rounds episode on painless vision loss, the NAION fellow eye was the disc at risk, with almost no cup.
+Maya: Right, and the hook there was "small cup, big problem, no scalpel." Glaucoma runs the other way: a larger cup-to-disc ratio is the risk marker.
+Theo: One more trial check. Does lowering pressure slow established glaucoma?
+Maya: Yes. In the Early Manifest Glaucoma Trial, two hundred fifty-five patients with early glaucoma were treated or observed. Treatment lowered pressure by twenty-five percent.
+Maya: Progression occurred in forty-five percent of treated patients versus sixty-two percent of controls, over a median of six years.
+Theo: And the UK Glaucoma Treatment Study?
+Maya: UKGTS compared latanoprost with placebo. At twenty-four months, pressure fell three point eight millimeters of mercury with latanoprost versus zero point nine with placebo. The hazard ratio for time to field deterioration was zero point four four.
+Theo: How much risk drops per millimeter of mercury?
+Maya: The sources don't settle one figure. One guideline summary says about ten percent, and one review says about eight percent.
+Theo: One more angle. Does a normal pressure rule out glaucoma?
+Maya: No. Normal-tension glaucoma exists, and risk rises with pressure even within the statistically normal range.
+Theo: So pressure is a risk factor, not a definition.
+Maya: Exactly. That's why the disc, the OCT, and the fields carry the diagnosis.
+
+Maya: Recap. Goldmann is the reference, read through corneal thickness. OHTS halved conversion. EMGT and UKGTS showed slower progression with lower pressure.
+
+# Chapter 2: OCT and structure
+Theo: Chapter two, structure. Question four. Why can't you follow advanced glaucoma with retinal nerve fiber layer thickness alone? Pause here.
+Maya: Because of the floor effect. In advanced disease the nerve fiber layer has thinned down to a residual level that includes non-neural tissue, so further loss stops showing up.
+Theo: So a flat nerve fiber layer trend can look stable while the patient keeps losing ground.
+Maya: Yes. At that stage, macular OCT plus ten-two visual fields is the better way to follow the remaining central vision.
+Theo: Question five. Pause and predict. A myopic patient's nerve fiber layer prints red. Does red always mean glaucoma? Pause here.
+Maya: OCT printouts color thickness against a normal database: green, yellow, red. Red disease is a nerve fiber layer flagged red when there's no glaucomatous damage, for example in myopia.
+Theo: Push-back. Surely a red scan in a myope still means something.
+Maya: It might, but high myopia, small or tilted discs, and disc swelling can make the measurement unreliable. In those eyes, the macular parameters are a useful reference.
+Theo: And can I compare a scan from one OCT brand with last year's scan from another?
+Maya: No. OCT values from different machines aren't comparable, so follow each patient on the same device.
+Theo: Callback. In our Anti-VEGF deep dive, OCT activity meant new or increased fluid in or under the retina.
+Maya: Same machine, different question. In glaucoma we look for thickness and change over time in the nerve fiber layer and ganglion cell layers, not fluid.
+Maya: Pearl: read the OCT as a trend on one device, and check the raw scan before trusting the colors. Memory hook: Floor, Red, Machine.
+Theo: And a green OCT rules out glaucoma?
+Maya: No. Structure and function often disagree. European Glaucoma Society guidelines note that agreement between OCT classification and visual fields is only moderate.
+Maya: Recap. OCT measures structure, it floors out in advanced disease, it can flag false red in myopes, and it only moderately agrees with fields.
+
+# Chapter 3: Visual fields and function
+Theo: Chapter three, function. Question six. When does a ten-two field add something to a twenty-four-two? Pause here.
+Maya: The ten-two tests sixty-eight points across the central ten degrees, on a two-degree grid. The twenty-four-two uses a six-degree grid and samples the center sparsely.
+Theo: So the ten-two is for advanced glaucoma, when only central vision is left.
+Maya: That's one use. But central damage can also occur early, and a modest twenty-four-two mean deviation can hide meaningful paracentral loss.
+Theo: Push-back. If the twenty-four-two is the standard, why add another test that takes time?
+Maya: Because central loss affects reading and quality of life. If the macula or ganglion cell layer looks suspicious, the extra test earns its time.
+Maya: Pearl: ten-two for the central ten.
+Theo: Question seven. Pause and predict. The OCT is stable but the field is changing. Which one wins? Pause here.
+Maya: Neither automatically. Structural loss on OCT can come before field loss, and field change can appear while OCT looks stable. Disagreement is a prompt to look harder.
+Theo: So the decision rests on the combination.
+Maya: Yes. Disc exam, OCT, fields, pressure, and change over time, together.
+Theo: Callback to Case Rounds again. An altitudinal field defect with a swollen disc pointed to NAION.
+Maya: Right. Glaucomatous field loss follows the nerve fiber bundle pattern and progresses slowly, so tempo and disc appearance separate the two.
+Maya: Recap. Twenty-four-two is the standard grid, ten-two densifies the center, and structure and function complement each other.
+
+# Chapter 4: SLT first-line
+Maya: Chapter four, treatment. Question eight. In the LiGHT trial, how many patients who started with SLT were drop-free at three years? Pause here.
+Theo: My guess is about half.
+Maya: Higher. LiGHT randomized seven hundred eighteen patients with newly diagnosed open-angle glaucoma or ocular hypertension, three hundred fifty-six to SLT and three hundred sixty-two to drops. SLT was delivered over three hundred sixty degrees.
+Maya: At thirty-six months, seventy-four point two percent of the SLT group needed no drops to keep pressure at target.
+Theo: Question nine. Pause and predict. If three quarters of laser patients skipped drops, were their pressures less well controlled? Pause here.
+Maya: Yes. SLT eyes were within target pressure at ninety-three percent of visits, versus ninety-one point three percent with drops. Glaucoma surgery was needed in none versus eleven patients.
+Theo: So drop-free didn't mean under-treated.
+Maya: Correct. Pearl: laser first is a starting strategy, not a cure.
+Theo: Question ten. What happened at six years, and what do guidelines say now? Pause here.
+Maya: At six years, sixty-nine point eight percent of SLT-arm eyes were at or below target without medical or surgical treatment. Cataract surgery was done in ninety-five eyes in the drops arm versus fifty-seven in the SLT arm.
+Theo: And the six-year progression numbers?
+Maya: The six-year report described less progression and fewer trabeculectomies with SLT first, but we confirmed those exact figures from only one source, so I won't quote them as settled.
+
+Theo: Push-back. Doesn't SLT wear off?
+Maya: It can. NICE says consider a second three-hundred-sixty-degree SLT if the effect of an initially successful treatment has faded.
+Maya: NICE guideline NG eighty-one, updated in twenty twenty-two, says offer three-hundred-sixty-degree SLT for newly diagnosed chronic open-angle glaucoma that isn't advanced.
+Maya: It also offers SLT for ocular hypertension with pressure of twenty-four or more in people at lifetime risk of visual impairment. Pigment dispersion syndrome is excluded.
+Theo: And SLT first means no drops ever?
+Maya: No. NICE notes SLT can delay drops and reduce, but not remove, the chance they're needed. Memory hook: seventy-four at three, seventy at six.
+Maya: Recap. LiGHT showed most patients drop-free at three years, control at least as good as drops, and durable benefit at six years. NICE now offers SLT first.
+
+# Closing quiz
+Theo: Final recap. Read pressure through corneal thickness. OHTS, EMGT, and UKGTS proved lowering pressure changes outcomes. Watch the OCT floor and red disease. Use ten-two for the central ten. And SLT first is now a guideline-backed start.
+Maya: Closing quiz. Question one: name the five OHTS predictors. Pause here.
+Theo: Age, pressure, central corneal thickness, vertical cup-to-disc ratio, and pattern standard deviation. ACT-VP.
+Maya: Question two: in advanced glaucoma, what replaces nerve fiber layer thickness for monitoring? Pause here.
+Theo: Macular OCT and ten-two visual fields, because of the floor effect.
+Maya: Question three: what share of LiGHT patients starting with SLT were drop-free at thirty-six months? Pause here.
+Theo: Seventy-four point two percent.
+Maya: That's Quiz Review. Next in the queue, the red eye that is not conjunctivitis.

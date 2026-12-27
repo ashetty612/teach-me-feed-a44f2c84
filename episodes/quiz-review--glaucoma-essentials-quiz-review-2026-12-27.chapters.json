@@ -1,0 +1,29 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Cold open"
+  },
+  {
+   "startTime": 39.2,
+   "title": "Chapter 1: IOP and the pressure trials"
+  },
+  {
+   "startTime": 266.4,
+   "title": "Chapter 2: OCT and structure"
+  },
+  {
+   "startTime": 394.1,
+   "title": "Chapter 3: Visual fields and function"
+  },
+  {
+   "startTime": 501.9,
+   "title": "Chapter 4: SLT first-line"
+  },
+  {
+   "startTime": 664.2,
+   "title": "Closing quiz"
+  }
+ ]
+}

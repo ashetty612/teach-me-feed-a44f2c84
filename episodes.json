@@ -1138,5 +1138,89 @@
     "url": "https://dpanther.fiu.edu/record/1518"
    }
   ]
+ },
+ {
+  "id": "quiz-review--glaucoma-essentials-quiz-review-2026-12-27",
+  "title": "Quiz Review \u00b7 Glaucoma Essentials (IOP, OCT, Visual Fields, SLT First-Line)",
+  "format": "Quiz Review",
+  "topic": "Glaucoma Essentials (IOP, OCT, Visual Fields, SLT First-Line)",
+  "date": "2026-12-27",
+  "file": "quiz-review--glaucoma-essentials-quiz-review-2026-12-27.mp3",
+  "bytes": 8725796,
+  "mime": "audio/mpeg",
+  "seconds": 727,
+  "summary": "This episode covers essential glaucoma management principles, including intraocular pressure measurement pitfalls, pressure trials, optical coherence tomography interpretation, visual field testing, and first-line selective laser trabeculoplasty. It breaks down foundational clinical data and guideline recommendations for expert-level ophthalmic practice.",
+  "key_points": [
+   "Goldmann applanation tonometry is distorted by corneal thickness, with thin corneas underestimating true pressure.",
+   "The Ocular Hypertension Treatment Study demonstrated that medical treatment roughly halved the five-year conversion rate to primary open-angle glaucoma.",
+   "Five baseline factors predict conversion from ocular hypertension to glaucoma: age, IOP, central corneal thickness, vertical cup-to-disc ratio, and pattern standard deviation.",
+   "Advanced glaucoma cannot be reliably monitored by retinal nerve fiber layer thickness alone due to the measurement floor effect.",
+   "OCT values from different device brands are not interchangeable, and false red flags can occur in conditions like high myopia.",
+   "The 10-2 visual field test provides essential high-density mapping of the central ten degrees for advanced or paracentral damage.",
+   "The LiGHT trial showed that 74.2 percent of patients starting with selective laser trabeculoplasty were drop-free at 36 months while maintaining target pressure control.",
+   "NICE guidelines recommend offering 360-degree SLT as a first-line treatment for newly diagnosed chronic open-angle glaucoma that is not advanced."
+  ],
+  "pearls": [
+   "Pressure is exposure, and the cornea is the lens you read it through; always check pachymetry alongside tonometry.",
+   "In advanced glaucoma where the nerve fiber layer reaches its floor, switch to macular OCT and 10-2 visual fields to follow central vision.",
+   "Read optical coherence tomography scans as a longitudinal trend on a single device and inspect the raw scan before trusting color flags.",
+   "Laser first is a starting strategy and can delay or reduce the need for drops, but it is not a permanent cure."
+  ],
+  "quiz": [
+   {
+    "q": "What were the five baseline factors identified in OHTS that predict conversion from ocular hypertension to POAG?",
+    "a": "Age, intraocular pressure, central corneal thickness, vertical cup-to-disc ratio, and pattern standard deviation."
+   },
+   {
+    "q": "Why is retinal nerve fiber layer thickness alone inadequate for following advanced glaucoma?",
+    "a": "Due to the floor effect, where the nerve fiber layer thins down to a residual baseline including non-neural tissue and further loss stops registering."
+   },
+   {
+    "q": "What percentage of patients in the LiGHT trial who started with selective laser trabeculoplasty remained drop-free at 36 months?",
+    "a": "Seventy-four point two percent."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Gazzard et al. LiGHT: SLT versus eye drops for first-line treatment (Lancet 2019)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6495367/"
+   },
+   {
+    "title": "Selective Laser Trabeculoplasty in Open-Angle Glaucoma and Ocular Hypertension: a narrative review (J Clin Med 2026)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13666129/"
+   },
+   {
+    "title": "Selective Laser Trabeculoplasty After Medical Treatment for Glaucoma or Ocular Hypertension (JAMA Ophthalmol 2025)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11843460/"
+   },
+   {
+    "title": "NICE NG81 Glaucoma: diagnosis and management, recommendations",
+    "url": "https://www.nice.org.uk/guidance/ng81/chapter/Recommendations"
+   },
+   {
+    "title": "Intraocular pressure reduction in glaucoma: Does every mmHg count? (Taiwan J Ophthalmol 2020)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7787090/"
+   },
+   {
+    "title": "European Glaucoma Society Terminology and Guidelines, 4th edition, Chapter 2 (Br J Ophthalmol 2017)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5583685/"
+   },
+   {
+    "title": "Baseline visual field patterns predict glaucoma onset in OHTS (Invest Ophthalmol Vis Sci 2024)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10901249/"
+   },
+   {
+    "title": "Optical coherence tomography in glaucoma: a practical guide (F1000Research)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10951567/"
+   },
+   {
+    "title": "Central visual field in glaucoma: an updated review (Taiwan J Ophthalmol 2024)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11488810/"
+   },
+   {
+    "title": "When Intraocular Pressure Control Is Not Disease Control (J Clin Med 2026)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13859687/"
+   }
+  ]
  }
 ]
